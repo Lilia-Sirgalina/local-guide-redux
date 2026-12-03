@@ -46,7 +46,7 @@ export const beaches = [
         name: "Playa Malgrat",
         image: malgrat,
         description: {
-            es: "La Playa Malgrat es un rincón tranquilo donde encontrará una playa casi virgen, con poca gente y pocos servicios, ideal para quienes desean disfrutar del mar con calma. La visitan principalmente residentes locales, por lo que suele estar poco concurrida, a diferencia de otras playas más turísticas. Se encuentra a unos 17 minutos en coche y se recomienda acceder desde Malgrat de Mar.",
+            es: "La Playa Malgrat es un rincón tranquilo donde encontraréis una playa casi virgen, con poca gente y pocos servicios, ideal para quienes desean disfrutar del mar con calma. La visitan principalmente residentes locales, por lo que suele estar poco concurrida, a diferencia de otras playas más turísticas. Se encuentra a unos 17 minutos en coche y se recomienda acceder desde Malgrat de Mar.",
             en: "Playa Malgrat is a peaceful spot where you will find an almost unspoiled beach, with few visitors and limited services, ideal for those who want to enjoy the sea in tranquility. It is mainly visited by locals, so it is usually uncrowded, unlike more touristy beaches. It is about a 17-minute drive away, and access from Malgrat de Mar is recommended.",
             fr: "La Playa Malgrat est un endroit paisible où vous trouverez une plage presque vierge, peu fréquentée et avec peu de services, idéale pour ceux qui souhaitent profiter de la mer en toute tranquillité. Elle est principalement fréquentée par les habitants, ce qui la rend généralement moins bondée que les plages plus touristiques. Elle se trouve à environ 17 minutes en voiture et il est recommandé d’y accéder depuis Malgrat de Mar."
         },
