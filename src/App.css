@@ -70,13 +70,30 @@ h1 {
     background-attachment: fixed;
 }
 
-h2 {
+h2, .cityTab {
     font-family: "Montserrat", sans-serif;
     color: #212020;
     background-color: rgba(239, 243, 245, 0.9); 
     padding: 10px;
     border-radius: 10px; 
     text-align: center;   
+}
+
+.cityTabs {
+    gap: 10px;
+    margin: 0.83em 0;
+}
+
+.cityTab {
+    flex: 1;
+    border: 0;
+    font-size: 1.5em;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.cityTab[aria-selected='true'] {
+    box-shadow: inset 0 -3px #EA0558;
 }
 
 .supermarkets, .top3beaches {    
@@ -105,7 +122,7 @@ h2 {
         0 20px 40px rgba(0, 0, 0, 0.12);    
 }
 
-h3, h4 {
+h3, h4, .barcelonaNotes {
     color: #EA0558;
 }
 
@@ -238,15 +255,25 @@ h3, h4 {
     background-image: url("./assets/plate1.jpg");    
 }
 
+.Barcelona {
+    background-image:
+        linear-gradient(rgb(0 0 0 / 25%), rgb(0 0 0 / 25%)),
+        url(./assets/barcelona-city.avif);
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+
+.Girona {
+    background-image: url(./assets/girona-city.jpg);
+}
+
 span {
     color: #EA0558;
     font-weight: 600;
 }
 
-.restaurantsCard {
+.restaurantsCard, .barcelonaCard {
     margin-top: 20px;
-    width: 300px;
-    height: 670px;    
     border-radius: 20px;
     padding: 25px;
     margin-bottom: 20px;
@@ -256,6 +283,55 @@ span {
     box-shadow: 
         0 8px 15px rgba(0, 0, 0, 0.1),
         0 20px 40px rgba(0, 0, 0, 0.12); 
+}
+
+.restaurantsCard {
+    width: 300px;
+    height: 670px;
+}
+
+.barcelonaCard {
+    box-sizing: border-box;
+    width: min(100%, 430px);
+    padding-inline: 8px;
+}
+
+.barcelonaCarousel {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+}
+
+.barcelonaCards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 12px;
+}
+
+.barcelonaCards .barcelonaCard {
+    margin: 0;
+    padding-inline: 25px;
+}
+
+.barcelonaCardImage {
+    max-width: 100%;
+    object-fit: cover;
+}
+
+.barcelonaNotes {
+    width: fit-content;
+    margin-inline: auto;
+    padding-inline-start: 1.25em;
+    text-align: start;
+}
+
+.barcelonaWebsiteLinks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
 }
 
 .topRestaurantsCarrousel {
@@ -310,7 +386,7 @@ span {
         font-size: 15px;    
     }
 
-    h2 {
+    h2, .cityTab {
         font-size: 22px;
     }   
 

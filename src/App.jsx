@@ -3,7 +3,7 @@ import './App.css'
 import Home from './Home';
 import Beaches from './BeachesComponents/Beaches';
 import Restaurants from './RestaurantsComponents/Restaurants';
-import Barcelona from './Barcelona';
+import Barcelona from './CitiesComponents/BarcelonaGirona';
 import ActiveAndNature from './ActiveAndNature';
 import Shopping from './Shopping';
 import Layout from './Layout';
