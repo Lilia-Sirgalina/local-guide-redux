@@ -11,6 +11,7 @@ import acuarium from '../assets/barcelonaPictures/AQUARIUM.webp'
 import cosmoCaixa from '../assets/barcelonaPictures/CosmoCaixa.jpg'
 import telefericoMontjuic from '../assets/barcelonaPictures/telefericoMontjuic.avif'
 import tibidabo from '../assets/barcelonaPictures/tibidabo.avif'
+import campNou from '../assets/barcelonaPictures/camp-nou.jpeg'
 
 
 export const barcelona = [
@@ -309,6 +310,27 @@ export const barcelona = [
             {
                 name: "Templo del Sagrado Corazón",
                 url: "https://templotibidabo.es/"
+            }
+        ]
+    },
+    {
+        id: "camp-nou",
+        name: "Spotify Camp Nou y Museo del FC Barcelona",
+        image: campNou,
+        description: {
+            es: "Una visita imprescindible para los amantes del fútbol y los seguidores del FC Barcelona. Descubre la historia del legendario club, sus trofeos, los momentos más emocionantes de sus grandes jugadores y las experiencias audiovisuales e interactivas del museo. Completa tu visita con una experiencia en el emblemático estadio Spotify Camp Nou. Un plan especialmente emocionante para los pequeños aficionados al fútbol.",
+            en: "A must-see attraction for football lovers and FC Barcelona fans. Discover the history of the legendary club, its trophies, the most exciting moments of its greatest players and the museum's interactive and audiovisual experiences. Complete your visit with an experience at the iconic Spotify Camp Nou stadium. An especially exciting adventure for young football fans.",
+            fr: "Une visite incontournable pour les amateurs de football et les supporters du FC Barcelone. Découvrez l’histoire du club légendaire, ses trophées, les moments les plus marquants de ses grands joueurs et les expériences audiovisuelles et interactives du musée. Complétez votre visite par une expérience dans l’emblématique stade Spotify Camp Nou. Une aventure particulièrement passionnante pour les jeunes amateurs de football."
+        },
+        advanceBooking: true,
+        free: false,
+        architectureCulture: true,
+        parksViewpoints: false,
+        kidsFriendly: true,
+        websites: [
+            {
+                name: "Spotify Camp Nou & Barça Museum",
+                url: "https://www.fcbarcelona.com/en/tickets/camp-nou-experience"
             }
         ]
     },
