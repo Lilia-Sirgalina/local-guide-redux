@@ -1,3 +1,11 @@
+export const barcelonaFilters = [
+    { type: 'excursions', label: 'day trips' },
+    { type: 'architectureCulture', label: 'architecture and culture' },
+    { type: 'parksViewpoints', label: 'parks and viewpoints' },
+    { type: 'kidsFriendly', label: 'with children' },
+    { type: 'ALL', label: 'all barcelona' },
+];
+
 export const restaurantFilters = [
     { type: "onlyLunch", label: "only lunch", value: true },
     { type: "lunchAndDinner", label: "lunch/dinner", value: true },
