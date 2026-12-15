@@ -36,13 +36,13 @@ export const barcelonaExcursions = [
     {
         id: "bus-turistic",
         name: {
-            es: "Descubre Barcelona en Bus Turístic",
+            es: "Descubrid Barcelona en Bus Turístic",
             en: "Discover Barcelona by Tourist Bus",
             fr: "Découvrez Barcelone en bus touristique"
         },
         image: null,
         description: {
-            es: "El Barcelona Bus Turístic permite descubrir los lugares más emblemáticos de la ciudad cómodamente y a tu propio ritmo.\n\nAmbas rutas tienen parada en la plaza de Cataluña, donde encontrarás un aparcamiento subterráneo para dejar el coche. Te recomendamos elegir una de las dos rutas según tus intereses y disfrutar del recorrido sin prisas.",
+            es: "El Barcelona Bus Turístic permite descubrir los lugares más emblemáticos de la ciudad cómodamente y a vuestro propio ritmo.\n\nAmbas rutas tienen parada en la plaza de Cataluña, donde encontraréis un aparcamiento subterráneo para dejar el coche. Os recomendamos elegir una de las dos rutas según vuestros intereses y disfrutar del recorrido sin prisas.",
             en: "Barcelona Bus Turístic lets you explore the city’s most iconic sights in comfort and at your own pace.\n\nBoth routes stop at Plaça de Catalunya, where you can leave your car in the underground car park. We recommend choosing the route that interests you most and taking your time to enjoy the ride.",
             fr: "Le Barcelona Bus Turístic vous permet de découvrir les sites emblématiques de la ville à votre rythme, confortablement installé.\n\nLes deux circuits s’arrêtent à la plaça de Catalunya, où vous pourrez laisser votre voiture dans un parking souterrain. Nous vous conseillons de choisir le circuit qui vous intéresse le plus et de prendre le temps de profiter du trajet."
         },
@@ -63,7 +63,7 @@ export const barcelonaExcursions = [
         practicalInfo: {
             es: [
                 "Un mismo billete permite utilizar las dos rutas.",
-                "Puedes subir y bajar tantas veces como quieras durante la validez del billete.",
+                "Podéis subir y bajar tantas veces como queráis durante la validez del billete.",
                 "Cada ruta completa dura aproximadamente dos horas, sin contar las visitas.",
                 "Los autobuses pasan cada 10–25 minutos, según la temporada.",
                 "Disponen de audioguías en varios idiomas.",
@@ -140,7 +140,7 @@ export const barcelonaExcursions = [
                 "La entrada al Aquàrium es de pago.",
                 "Las visitas turísticas al interior de la catedral y de la basílica pueden ser de pago.",
                 "El mercado de la Boquería abre habitualmente de lunes a sábado y permanece cerrado los domingos.",
-                "Vigila tus pertenencias en las zonas más concurridas."
+                "Vigilad vuestras pertenencias en las zonas más concurridas."
             ],
             en: [
                 "Most of the route is free to explore.",
@@ -169,7 +169,7 @@ export const barcelonaExcursions = [
         },
         image: null,
         description: {
-            es: "Puedes dejar el coche en alguno de los numerosos aparcamientos situados cerca de la primera o de la última visita de tu itinerario.",
+            es: "Podéis dejar el coche en alguno de los numerosos aparcamientos situados cerca de la primera o de la última visita de vuestro itinerario.",
             en: "You can leave your car in one of the many car parks near the first or last stop on your itinerary.",
             fr: "Vous pouvez laisser votre voiture dans l’un des nombreux parkings situés près de la première ou de la dernière étape de votre itinéraire."
         },
@@ -187,7 +187,7 @@ export const barcelonaExcursions = [
                     }
                 ],
                 transfer: {
-                    es: "Desde la estación de metro Diagonal, toma la línea L5 en dirección a Vall d’Hebron y baja en la estación Sagrada Família. También puedes realizar este trayecto en taxi.",
+                    es: "Desde la estación de metro Diagonal, tomad la línea L5 en dirección a Vall d’Hebron y bajad en la estación Sagrada Família. También podéis realizar este trayecto en taxi.",
                     en: "From Diagonal metro station, take line L5 towards Vall d’Hebron and get off at Sagrada Família. You can also take a taxi.",
                     fr: "À la station de métro Diagonal, prenez la ligne L5 en direction de Vall d’Hebron et descendez à la station Sagrada Família. Vous pouvez aussi faire ce trajet en taxi."
                 }
@@ -218,9 +218,9 @@ export const barcelonaExcursions = [
         practicalInfo: {
             es: [
                 "Es muy recomendable reservar con antelación las entradas para todos los monumentos, especialmente la Sagrada Família y el Park Güell.",
-                "Organiza los horarios de las reservas dejando suficiente tiempo para los desplazamientos.",
-                "Si viajas con niños, recomendamos visitar el interior de la Casa Batlló y admirar La Pedrera únicamente desde el exterior.",
-                "Consulta los horarios de cierre del Park Güell, especialmente durante los meses de invierno.",
+                "Organizad los horarios de las reservas dejando suficiente tiempo para los desplazamientos.",
+                "Si viajáis con niños, recomendamos visitar el interior de la Casa Batlló y admirar La Pedrera únicamente desde el exterior.",
+                "Consultad los horarios de cierre del Park Güell, especialmente durante los meses de invierno.",
                 "Todas las visitas turísticas al interior de los monumentos y al Park Güell son de pago."
             ],
             en: [
