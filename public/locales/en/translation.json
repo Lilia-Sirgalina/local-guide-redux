@@ -1,4 +1,24 @@
 {
+    "medievalGirona": {
+        "title": "Discover medieval Girona",
+        "intro": "Most of Girona’s sights are in and around the Barri Vell, making it easy to explore on foot. Wander the charming medieval streets, discover filming locations from Game of Thrones and visit the city’s most iconic landmarks:",
+        "sights": [
+            "<cathedral>Girona Cathedral</cathedral> – an impressive cathedral with a monumental staircase and the widest Gothic nave in the world.",
+            "<houses>Cases de l’Onyar</houses> and <bridge>Pont de les Peixateries Velles</bridge> – the famous colourful riverside houses and the iconic red bridge designed by Gustave Eiffel’s company.",
+            "<quarter>Call Jueu</quarter> – one of Europe’s best-preserved medieval Jewish quarters.",
+            "<baths>Banys Àrabs</baths> – medieval baths dating back to the 12th century.",
+            "<gardens>Jardins dels Alemanys</gardens> – charming gardens surrounded by ancient walls and historic ruins.",
+            "<monastery>Monestir de Sant Pere de Galligants</monastery> – a beautiful Romanesque monastery that houses the Archaeology Museum of Catalonia."
+        ],
+        "walls": "Don’t miss the <walls>Passeig de la Muralla</walls>. Walk along the medieval city walls and climb the towers for panoramic views of Girona and the surrounding countryside.",
+        "lunch": "Round off your visit with a meal at one of the restaurants in the old town or on <square>Plaça de la Independència</square>.",
+        "tips": [
+            "Admission fees apply to the cathedral, the Arab Baths and the archaeology museum.",
+            "Check opening hours before your visit.",
+            "Wear comfortable shoes for the many steps, hills and cobbled streets in the old town."
+        ]
+    },
+    "info girona": "Girona is a beautiful medieval city about a 50-minute drive from our accommodation. Its charming cobbled streets, historic buildings and colourful houses along the River Onyar invite you to explore on foot at your own pace. We recommend setting aside half a day to a full day to stroll through the old town and visit its main landmarks.",
     "day trips": "Day trips",
     "with children": "With children",
     "all barcelona": "All",

@@ -1,11 +1,11 @@
-import santaSusanna from '../assets/beachesPictures/santa-susanna.png'
-import blanes from '../assets/beachesPictures/blanes.jpg'
-import calaTrons from '../assets/beachesPictures/cala-trons.jpg'
-import lloret from '../assets/beachesPictures/lloret-de-mar.jpg'
-import malgrat from '../assets/beachesPictures/malgrat-de-mar.jpg'
-import pineda from '../assets/beachesPictures/pineda-de-mar.jpg'
+import santaSusanna from '../assets/beachesPictures/santa-susanna.webp'
+import blanes from '../assets/beachesPictures/blanes.webp'
+import calaTrons from '../assets/beachesPictures/cala-trons.webp'
+import lloret from '../assets/beachesPictures/lloret-de-mar.webp'
+import malgrat from '../assets/beachesPictures/malgrat-de-mar.webp'
+import pineda from '../assets/beachesPictures/pineda-de-mar.webp'
 import saCaleta from '../assets/beachesPictures/sa-caleta.jpg'
-import santFrancesc from '../assets/beachesPictures/sant-francesc.jpg'
+import santFrancesc from '../assets/beachesPictures/sant-francesc.webp'
 import santaCristina from '../assets/beachesPictures/santa-cristina.webp'
 
 export const beaches = [

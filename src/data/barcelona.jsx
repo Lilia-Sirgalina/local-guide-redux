@@ -1,17 +1,17 @@
-import sagradaFamilia from '../assets/barcelonaPictures/historia-sagrada-familia.webp'
-import parkGuell from '../assets/barcelonaPictures/park-guell.jpg'
+import sagradaFamilia from '../assets/barcelonaPictures/historia-sagrada-familia.jpg'
+import parkGuell from '../assets/barcelonaPictures/park-guell.webp'
 import laRambla from '../assets/barcelonaPictures/la-rambla.jpeg'
 import casaBatlloMila from '../assets/barcelonaPictures/casa-batllo-mila.webp'
 import catedralBarcelona from '../assets/barcelonaPictures/Catedral-de-Barcelona.webp'
 import arcDeTriomf from '../assets/barcelonaPictures/arc-triomf.jpg'
-import zoo from '../assets/barcelonaPictures/barcelona-zoo.jpg'
+import zoo from '../assets/barcelonaPictures/barcelona-zoo.webp'
 import palauNacional from '../assets/barcelonaPictures/Magic-Fountain-Barcelona.avif'
 import basilica from '../assets/barcelonaPictures/basilica.jpg'
 import acuarium from '../assets/barcelonaPictures/AQUARIUM.webp'
-import cosmoCaixa from '../assets/barcelonaPictures/CosmoCaixa.jpg'
+import cosmoCaixa from '../assets/barcelonaPictures/CosmoCaixa.webp'
 import telefericoMontjuic from '../assets/barcelonaPictures/telefericoMontjuic.avif'
 import tibidabo from '../assets/barcelonaPictures/tibidabo.avif'
-import campNou from '../assets/barcelonaPictures/camp-nou.jpeg'
+import campNou from '../assets/barcelonaPictures/camp-nou.webp'
 
 
 export const barcelona = [

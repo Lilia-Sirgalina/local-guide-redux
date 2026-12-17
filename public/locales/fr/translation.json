@@ -1,4 +1,24 @@
 {
+    "medievalGirona": {
+        "title": "Découvrez la Gérone médiévale",
+        "intro": "Les principaux sites de Gérone se concentrent dans le Barri Vell et ses environs, ce qui permet de les découvrir facilement à pied. Flânez dans les charmantes ruelles médiévales, retrouvez les lieux de tournage de la célèbre série « Game of Thrones » et visitez les monuments emblématiques de la ville :",
+        "sights": [
+            "<cathedral>Cathédrale de Gérone</cathedral> – une cathédrale impressionnante avec son escalier monumental et la nef gothique la plus large du monde.",
+            "<houses>Cases de l’Onyar</houses> et <bridge>Pont de les Peixateries Velles</bridge> – les célèbres maisons colorées au bord de la rivière et l’emblématique pont rouge conçu par l’entreprise de Gustave Eiffel.",
+            "<quarter>Call Jueu</quarter> – l’un des quartiers juifs médiévaux les mieux préservés d’Europe.",
+            "<baths>Banys Àrabs</baths> – des bains médiévaux du XIIᵉ siècle.",
+            "<gardens>Jardins dels Alemanys</gardens> – de charmants jardins entourés d’anciens remparts et de vestiges historiques.",
+            "<monastery>Monestir de Sant Pere de Galligants</monastery> – un magnifique monastère roman qui abrite le musée d’Archéologie de Catalogne."
+        ],
+        "walls": "Ne manquez pas le <walls>Passeig de la Muralla</walls>. Vous pourrez parcourir les remparts médiévaux, monter dans les tours et profiter d’une vue panoramique sur Gérone et ses environs.",
+        "lunch": "Pour terminer la visite, nous vous conseillons de déjeuner dans l’un des restaurants de la vieille ville ou de la <square>Plaça de la Independència</square>.",
+        "tips": [
+            "L’entrée à la cathédrale, aux bains arabes et au musée d’archéologie est payante.",
+            "Vérifiez les horaires des monuments avant votre visite.",
+            "Prévoyez des chaussures confortables pour les nombreux escaliers, les pentes et les rues pavées de la vieille ville."
+        ]
+    },
+    "info girona": "Gérone est une magnifique ville médiévale située à environ 50 minutes en voiture de notre hébergement. Ses charmantes ruelles pavées, ses bâtiments historiques et ses maisons colorées au bord de l’Onyar invitent à la découvrir à pied, sans se presser. Nous vous conseillons de prévoir entre une demi-journée et une journée entière pour flâner dans la vieille ville et visiter ses principaux monuments.",
     "day trips": "Excursions à la journée",
     "with children": "Avec des enfants",
     "all barcelona": "Tout",

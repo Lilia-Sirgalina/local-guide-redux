@@ -1,7 +1,17 @@
+import { useTranslation } from 'react-i18next';
+import GironaCard from './GironaCard';
+
 const Girona = () => {
+    const { t } = useTranslation();
+
     return (
         <div className='Girona image'>
-            <h1>Girona component</h1>
+            <div className='trashInfo'>
+                <p>{t('info girona')}</p>
+            </div>
+            <div className='barcelonaCards'>
+                <GironaCard />
+            </div>
         </div>
     );
 };
