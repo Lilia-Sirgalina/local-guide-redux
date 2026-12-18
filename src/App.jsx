@@ -4,7 +4,7 @@ import Home from './Home';
 import Beaches from './BeachesComponents/Beaches';
 import Restaurants from './RestaurantsComponents/Restaurants';
 import Barcelona from './CitiesComponents/BarcelonaGirona';
-import ActiveAndNature from './ActiveAndNature';
+import ActiveAndNature from './ActiveAndNature/ActiveAndNature';
 import Shopping from './Shopping';
 import Layout from './Layout';
 

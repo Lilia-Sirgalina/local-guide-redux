@@ -120,10 +120,6 @@ export const barcelona = [
         kidsFriendly: false,
         websites: [
             {
-                name: "Barrio Gótico",
-                url: "https://www.barcelonaturisme.cat/wv3/es/page/1071/el-barri-gotic.html"
-            },
-            {
                 name: "Catedral de Barcelona",
                 url: "https://catedralbcn.org/"
             }
@@ -144,10 +140,6 @@ export const barcelona = [
         parksViewpoints: true,
         kidsFriendly: true,
         websites: [
-            {
-                name: "Arco del Triunfo",
-                url: "https://www.barcelonabusturistic.cat/es/arc-de-triomf"
-            },
             {
                 name: "Parque de la Ciudadela",
                 url: "https://patrimoni.gencat.cat/es/coleccion/la-ciutadella"
@@ -193,10 +185,6 @@ export const barcelona = [
             {
                 name: "Palacio Nacional (MNAC)",
                 url: "https://www.museunacional.cat/"
-            },
-            {
-                name: "Fuente Mágica de Montjuïc",
-                url: "https://guia.barcelona.cat/ca/detall/font-mgica-fonts-de-montjuc_95087125042.html"
             }
         ]
     },    
@@ -226,7 +214,7 @@ export const barcelona = [
         name: "Acuario de Barcelona",
         image: acuarium,
         description: {
-            es: "Situado en el Puerto Viejo, Acuario de Barcelona ofrece un fascinante viaje al mundo submarino. Su principal atracción es un espectacular túnel transparente de 80 metros que permite observar tiburones, rayas y numerosas especies marinas. Sus acuarios mediterráneos y tropicales, junto con sus espacios educativos e interactivos, convierten la visita en una experiencia inolvidable, especialmente para las familias con niños.",
+            es: "Situado en el Port Vell, Acuario de Barcelona ofrece un fascinante viaje al mundo submarino. Su principal atracción es un espectacular túnel transparente de 80 metros que permite observar tiburones, rayas y numerosas especies marinas. Sus acuarios mediterráneos y tropicales, junto con sus espacios educativos e interactivos, convierten la visita en una experiencia inolvidable, especialmente para las familias con niños.",
             en: "Located in Port Vell, Barcelona Aquarium offers a fascinating journey into the underwater world. Its main attraction is a spectacular 80-meter transparent tunnel where visitors can observe sharks, rays and numerous marine species. Its Mediterranean and tropical aquariums, together with educational and interactive areas, make the visit an unforgettable experience, especially for families with children.",
             fr: "Situé dans le Port Vell, L’Aquàrium de Barcelone propose un voyage fascinant dans le monde sous-marin. Son attraction principale est un spectaculaire tunnel transparent de 80 mètres permettant d’observer des requins, des raies et de nombreuses espèces marines. Ses aquariums méditerranéens et tropicaux, ainsi que ses espaces éducatifs et interactifs, offrent une expérience inoubliable, particulièrement aux familles avec enfants."
         },
@@ -309,7 +297,7 @@ export const barcelona = [
             },
             {
                 name: "Templo del Sagrado Corazón",
-                url: "https://templotibidabo.es/"
+                url: "https://tibidabo.salesianos.edu/"
             }
         ]
     },

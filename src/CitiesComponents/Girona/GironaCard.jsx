@@ -6,7 +6,7 @@ const links = {
     cathedral: link('https://catedraldegirona.cat/es/'),
     houses: link('https://web2.girona.cat/turisme/esp/monuments_onyar.php'),
     bridge: link('https://www.google.com/maps/search/?api=1&query=Pont+de+les+Peixateries+Velles+Girona'),
-    quarter: link('https://girona.cat/turisme/esp/monuments_call.php'),
+    quarter: <span className='gironaSight' />,
     baths: link('https://www.banysarabs.cat/'),
     gardens: link('https://www.google.com/maps/search/?api=1&query=Jardins+dels+Alemanys+Girona'),
     monastery: link('https://visitmuseum.gencat.cat/es/museo/museu-d-arqueologia-de-catalunya-girona'),

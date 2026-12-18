@@ -48,7 +48,11 @@ export const barcelonaExcursions = [
         },
         routes: [
             {
-                name: { es: "Ruta Azul", en: "Blue Route", fr: "Circuit bleu" },
+                name: {
+                    es: "Ruta Azul – Modernismo y arquitectura",
+                    en: "Blue Route – Modernism and Architecture",
+                    fr: "Circuit bleu – Modernisme et architecture"
+                },
                 url: "https://www.barcelonabusturistic.cat/es/ruta-azul"
             },
             {

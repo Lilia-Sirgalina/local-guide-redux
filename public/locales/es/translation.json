@@ -1,7 +1,10 @@
 {
+    "info activities": "En esta sección encontraréis una selección de actividades y lugares de ocio para disfrutar en familia. Una oportunidad perfecta para divertiros con los niños y vivir nuevas experiencias durante vuestras vacaciones. Os recomendamos consultar los horarios de apertura con antelación y, siempre que sea posible, reservar o comprar las entradas por adelantado.",
+    "activities and leisure": "Actividades y ocio",
+    "walks and parks": "Paseos y parques",
     "medievalGirona": {
-        "title": "Descubre la Girona medieval",
-        "intro": "Los principales lugares de interés de Girona se concentran en el Barri Vell y sus alrededores, por lo que puedes descubrirlos cómodamente a pie. Piérdete por sus encantadoras calles medievales, descubre los escenarios donde se rodó la famosa serie «Juego de Tronos» y visita sus monumentos más emblemáticos:",
+        "title": "Descubrid la Girona medieval",
+        "intro": "Los principales lugares de interés de Girona se concentran en el Barri Vell y sus alrededores, por lo que podéis descubrirlos cómodamente a pie. Perdeos por sus encantadoras calles medievales, descubrid los escenarios donde se rodó la famosa serie «Juego de Tronos» y visitad sus monumentos más emblemáticos:",
         "sights": [
             "<cathedral>Catedral de Girona</cathedral> – impresionante catedral con su monumental escalinata y la nave gótica más ancha del mundo.",
             "<houses>Cases de l’Onyar</houses> y <bridge>Pont de les Peixateries Velles</bridge> – las famosas casas de colores junto al río y el emblemático puente rojo diseñado por la empresa de Gustave Eiffel.",
@@ -10,15 +13,15 @@
             "<gardens>Jardins dels Alemanys</gardens> – unos encantadores jardines rodeados de antiguas murallas y restos históricos.",
             "<monastery>Monestir de Sant Pere de Galligants</monastery> – un precioso monasterio románico que alberga el Museo de Arqueología de Cataluña."
         ],
-        "walls": "No olvides recorrer el <walls>Passeig de la Muralla</walls>, donde podrás caminar sobre las antiguas murallas medievales, subir a sus torres y disfrutar de unas magníficas vistas panorámicas de Girona y sus alrededores.",
-        "lunch": "Para completar tu visita, te recomendamos comer en alguno de los restaurantes del casco antiguo o de la <square>Plaza de la Independencia</square>.",
+        "walls": "No olvidéis recorrer el <walls>Passeig de la Muralla</walls>, donde podréis caminar sobre las antiguas murallas medievales, subir a sus torres y disfrutar de unas magníficas vistas panorámicas de Girona y sus alrededores.",
+        "lunch": "Para completar vuestra visita, os recomendamos comer en alguno de los restaurantes del casco antiguo o de la <square>Plaza de la Independencia</square>.",
         "tips": [
             "La entrada a la catedral, los baños árabes y el museo arqueológico es de pago.",
-            "Consulta los horarios de los monumentos antes de tu visita.",
-            "Lleva calzado cómodo, ya que el casco antiguo cuenta con numerosas escaleras, cuestas y calles empedradas."
+            "Consultad los horarios de los monumentos antes de vuestra visita.",
+            "Llevad calzado cómodo, ya que el casco antiguo cuenta con numerosas escaleras, cuestas y calles empedradas."
         ]
     },
-    "info girona": "Girona es una preciosa ciudad medieval situada a unos 50 minutos en coche de nuestro alojamiento. Sus encantadoras calles empedradas, sus edificios históricos y sus pintorescas casas de colores junto al río Onyar invitan a descubrirla a pie y sin prisas. Te recomendamos dedicar entre medio día y un día completo a pasear por su casco antiguo y visitar sus principales monumentos.",
+    "info girona": "Girona es una preciosa ciudad medieval situada a unos 50 minutos en coche de nuestro alojamiento. Sus encantadoras calles empedradas, sus edificios históricos y sus pintorescas casas de colores junto al río Onyar invitan a descubrirla a pie y sin prisas. Os recomendamos dedicar entre medio día y un día completo a pasear por su casco antiguo y visitar sus principales monumentos.",
     "day trips": "Excursiones de un día",
     "with children": "Con niños",
     "all barcelona": "Todos",
