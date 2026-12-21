@@ -17,7 +17,8 @@ export const activities = [
             fr: "Situé à Palafolls, à seulement 14 minutes en voiture de notre hébergement, Marineland combine un parc aquatique et un parc zoologique marin. Vous pourrez profiter de toboggans aquatiques sensationnels, de piscines, d'espaces de jeux aquatiques pour les plus petits et de fascinants spectacles de dauphins et d'otaries. Un endroit idéal pour passer une journée rafraîchissante et divertissante en famille pendant vos vacances."
         },
         recommended: true,
-        website: "https://www.marineland.es/catalunya/"
+        website: "https://www.marineland.es/catalunya/",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Marineland+Catalunya%2C+Palafolls%2C+Spain"
     },
     {
         id: "activ-natura",
@@ -29,7 +30,8 @@ export const activities = [
             fr: "Situé à Santa Susanna, à seulement 9 minutes en voiture de notre hébergement, Activ Natura est un parc d'aventure en pleine nature. Vous pourrez profiter de parcours dans les arbres, de tyroliennes, de ponts suspendus, de laser game, de jeux d'évasion en plein air et de footgolf. Une excellente occasion de vivre des expériences passionnantes en famille ou entre amis. Nous vous recommandons de réserver à l'avance."
         },
         recommended: true,
-        website: "https://www.activnatura.com/"
+        website: "https://www.activnatura.com/",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Activ+Natura%2C+Santa+Susanna%2C+Spain"
     },
     {
         id: "omno-park",
@@ -41,7 +43,8 @@ export const activities = [
             fr: "Situé à Lloret de Mar, Omno Park est un parc de loisirs et d'aventure en plein air proposant des activités pour tous les âges. Les plus petits pourront profiter de structures gonflables, de piscines, de jeux d'eau et de piscines à balles, tandis que les plus grands découvriront des parcours dans les arbres, des tyroliennes, du laser game, du minigolf et des tricycles de drift. Un endroit idéal pour s'amuser en famille au cœur de la nature."
         },
         recommended: true,
-        website: "https://omnopark.com/"
+        website: "https://omnopark.com/",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Omno+Park%2C+Lloret+de+Mar%2C+Spain"
     },
     {
         id: "water-world",
@@ -53,7 +56,8 @@ export const activities = [
             fr: "Situé à Lloret de Mar, Water World est l'un des plus grands parcs aquatiques de la Costa Brava. Vous pourrez profiter de toboggans spectaculaires, de piscines à vagues, de rapides et d'attractions à sensations fortes. Le parc dispose également d'espaces de jeux pour enfants, de piscines familiales et de vastes espaces verts pour vous détendre. Une excellente option pour passer une journée divertissante en famille."
         },
         recommended: false,
-        website: "https://waterworld.es/"
+        website: "https://waterworld.es/",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Water+World%2C+Lloret+de+Mar%2C+Spain"
     },        
     {
         id: "karting-blanes",
@@ -65,7 +69,8 @@ export const activities = [
             fr: "Situé à Blanes, ce karting est une excellente option pour les amateurs de vitesse et de compétition. Il dispose de deux circuits et de différents types de karts adaptés à l'âge et à l'expérience de chaque pilote. Les enfants peuvent conduire dès 5 ans sur le circuit réservé aux plus petits. Vous trouverez également un bar avec terrasse pour profiter des courses."
         },
         recommended: false,
-        website: "https://www.kartingblanes.com/"
+        website: "https://www.kartingblanes.com/",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Karting+Club+Blanes%2C+Blanes%2C+Spain"
     },
     {
         id: "bowling-center-blanes",
@@ -77,6 +82,7 @@ export const activities = [
             fr: "Situé à Blanes, Bowling Center est un centre de loisirs idéal pour passer du temps en famille ou entre amis. Il dispose de 12 pistes de bowling, d'un espace de jeux avec billard, baby-foot et air hockey, ainsi que d'une aire de jeux intérieure de plus de 400 m² avec structures gonflables, toboggans, trampolines et piscine à balles. Une cafétéria est également disponible. Une excellente alternative pour les jours de pluie."
         },
         recommended: false,
-        website: "https://www.bowlingcenterblanes.com/es"
+        website: "https://www.bowlingcenterblanes.com/es",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Bowling+Center+Blanes%2C+Blanes%2C+Spain"
     },
 ];

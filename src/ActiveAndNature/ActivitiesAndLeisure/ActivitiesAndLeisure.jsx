@@ -15,7 +15,14 @@ const ActivitiesAndLeisure = () => {
                 <TopActivitiesCarousel />
             </div>
             <div className='header'>
-                <h2 className='filteredBtn exploreMore'>{t('explore more')}</h2>
+                <h2 className='filteredBtn exploreMore'>
+                    {t('explore more')}
+                    <svg aria-hidden='true' width='20' height='20' viewBox='0 0 24 24'
+                        fill='none' stroke='currentColor' strokeWidth='2.5'
+                        strokeLinecap='round' strokeLinejoin='round'>
+                        <path d='M5 9l7 7 7-7' />
+                    </svg>
+                </h2>
             </div>
             <div className='barcelonaCards'>
                 {activities.map(activity => (

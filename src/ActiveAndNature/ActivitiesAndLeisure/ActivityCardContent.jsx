@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 const ActivityCardContent = ({ activity }) => {
     const { t, i18n } = useTranslation();
     const lang = i18n.language.split('-')[0];
-    const { name, image, description, website } = activity;
+    const { name, image, description, website, gps } = activity;
 
     return (
         <>
@@ -14,6 +14,10 @@ const ActivityCardContent = ({ activity }) => {
                 <a className='linkToGoogle colorRestaurantsLink googleLink'
                     href={website} target='_blank' rel='noopener noreferrer'>
                     {t('official website')}
+                </a>
+                <a className='linkToGoogle colorRestaurantsLink googleLink'
+                    href={gps} target='_blank' rel='noopener noreferrer'>
+                    {t('directions')}
                 </a>
             </div>
         </>

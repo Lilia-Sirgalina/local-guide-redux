@@ -253,6 +253,12 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     background-color: #eff3f5;
 }
 
+.exploreMore svg {
+    display: block;
+    margin: 4px auto 0;
+    color: #EA0558;
+}
+
 .barcelonaBtn {
     cursor: pointer;
 }
