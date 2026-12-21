@@ -248,8 +248,12 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     background-color: rgb(210, 180, 120);
 }
 
-.barcelonaBtn {
+.barcelonaBtn,
+.exploreMore {
     background-color: #eff3f5;
+}
+
+.barcelonaBtn {
     cursor: pointer;
 }
 
@@ -451,6 +455,51 @@ span {
         border-radius: 20px;
     }
 
+    .ActivitiesAndLeisure .top3beaches .barcelonaCard {
+        margin-block: 14px;
+    }
+
+    .ActivitiesAndLeisure .barcelonaCards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+        justify-items: center;
+    }
+
+    .ActivitiesAndLeisure .barcelonaCards .barcelonaCard {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ActivitiesAndLeisure .barcelonaCard p {
+        text-align: start;
+    }
+
+    .ActivitiesAndLeisure .barcelonaCard h3 {
+        margin-block: 8px 14px;
+        text-wrap: balance;
+    }
+
+    .ActivitiesAndLeisure .barcelonaCardImage {
+        display: block;
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .ActivitiesAndLeisure .barcelonaWebsiteLinks {
+        width: 100%;
+        margin-top: auto;
+    }
+
+    .ActivitiesAndLeisure .linkToGoogle {
+        width: 100%;
+    }
+
+    .ActivitiesAndLeisure .exploreMore {
+        margin: 0;
+        font-size: 15px;
+    }
+
     .Girona .excursionCard p {
         text-align: start;
     }
@@ -476,33 +525,33 @@ span {
         text-wrap: balance;
     }
 
-    .Barcelona .top3beaches .barcelonaCard,
+    .top3beaches .barcelonaCard,
     .barcelonaCards .barcelonaCard {
         padding: 16px;
         line-height: 1.5;
     }
 
-    .Barcelona .top3beaches .barcelonaCard {
+    .top3beaches .barcelonaCard {
         display: grid;
         grid-template-columns: 44px minmax(0, 1fr) 44px;
         align-items: center;
         margin: 4px 0 14px;
     }
 
-    .Barcelona .recommendedHeader {
+    .top3beaches .barcelonaCard .recommendedHeader {
         grid-area: 1 / 2;
         font-size: clamp(17px, 5vw, 22px);
     }
 
-    .Barcelona .top3beaches .barcelonaCarousel {
+    .top3beaches .barcelonaCarousel {
         display: contents;
     }
 
-    .Barcelona .top3beaches .barcelonaCarousel > div {
+    .top3beaches .barcelonaCarousel > div {
         grid-area: 2 / 1 / 3 / -1;
     }
 
-    .Barcelona .btn {
+    .barcelonaCarousel .btn {
         width: 44px;
         height: 44px;
     }
@@ -528,12 +577,12 @@ span {
         padding: 14px 0 0;
     }
 
-    .Barcelona .barcelonaCardImage {
+    .barcelonaCardImage {
         height: auto;
         aspect-ratio: 280 / 150;
     }
 
-    .Barcelona .linkToGoogle {
+    .barcelonaCard .linkToGoogle {
         box-sizing: border-box;
         max-width: 100%;
         min-height: 44px;
