@@ -9,7 +9,7 @@ const Home = () => {
     const {i18n, t} = useTranslation();
     const lang = i18n.language.split("-")[0];
     const { currentItem, previous, next } = useCarousel(supermarkets);
-    const { id, name, image, description, source } = currentItem;   
+    const { name, image, description, source } = currentItem;
    
     
     return (
@@ -22,20 +22,16 @@ const Home = () => {
             <div className='supermarkets'>                        
                 
                 <div className='storeCard'>
-                    <div>
+                    <div className='storeCardHeader'>
                         <button className='btn' onClick={previous}><img src={prevBtn} alt="prev button" width="40px" /></button> 
-                    </div>
-
-                    <div>
                         <h3>{name}</h3>
-                        <img src={image} alt="supermarket" width="280px" height="150px" />
-                        <p>{description?.[lang] || description?.en}</p>
-                        <button className='linkToGoogle colorMarketLink'><a className='googleLink' href={source} target='_blank'>{t("google")}</a></button>
-                    </div>
-
-                    <div>
                         <button className='btn' onClick={next}><img src={nextBtn} alt="next button" width="40px" /></button> 
                     </div>
+                    <img className='storeCardImage' src={image} alt={name} width='280' height='150' />
+                    <p>{description?.[lang] || description?.en}</p>
+                    <a className='linkToGoogle colorMarketLink googleLink' href={source} target='_blank' rel='noopener noreferrer'>
+                        {t("google")}
+                    </a>
                 </div>                
                     
             </div>            

@@ -1,33 +1,19 @@
-import { useTranslation } from "react-i18next";
-import { getFilteredRestaurants } from "../redux/restaurantsSlice.js";
-import { useSelector } from "react-redux";
+import { useSelector } from 'react-redux';
+import { getFilteredRestaurants } from '../redux/restaurantsSlice.js';
+import RestaurantCardContent from './RestaurantCardContent';
 
-const RestaurantCards = ({cuisine}) => {
+const RestaurantCards = ({ cuisine }) => {
+    const restaurants = useSelector(getFilteredRestaurants);
 
-    const {i18n, t} = useTranslation();
-    const lang = i18n.language.split("-")[0];
+    return (
+        <div className='restaurantCards'>
+            {restaurants.map(restaurant => (
+                <article key={restaurant.id} className='restaurantsCard'>
+                    <RestaurantCardContent restaurant={restaurant} cuisine={cuisine} />
+                </article>
+            ))}
+        </div>
+    );
+};
 
-    const comida = useSelector(getFilteredRestaurants);    
-
-    return(
-        <div className="beaches-container">                   
-            {comida.map(restaurant => {
-                const {id, name, image, description, price, rating, source, mediterranean, chinese, localFood} = restaurant;                    
-
-                return (
-                    <div key={id} className='restaurantsCard'>
-                        <h3>{name}</h3>
-                        <img src={image} alt="beach" width="280px" height="150px" />
-                        <p>{description[lang]}</p>
-                        <p><span>{t("rating")}</span>{rating}</p>
-                        <p><span>{t("price")} </span>{price}</p>
-                        <p><span>{t("kitchen")}</span>{cuisine(restaurant)}</p>
-                        <button className='linkToGoogle colorRestaurantsLink'><a className='googleLink' href={source} target='_blank'>{t("google")}</a></button>
-                    </div> 
-                )                         
-            })}                
-        </div>    
-    )
-}
-
-export default RestaurantCards
+export default RestaurantCards;

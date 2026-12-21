@@ -1,14 +1,17 @@
 import { useTranslation } from "react-i18next";
 import { beachFilters } from "../data/filters.jsx";
-import { filterCategory } from "../redux/beachesSlice.js";
-import { useDispatch } from "react-redux";
+import { filterCategory, getActiveBeachFilter } from "../redux/beachesSlice.js";
+import { useDispatch, useSelector } from "react-redux";
+
+const filters = [...beachFilters, { type: null, value: "ALL", label: "show all" }];
 
 
 const BeachFilters = () => {
 
     const { t } = useTranslation();    
 
-    const dispatch = useDispatch();       
+    const dispatch = useDispatch();
+    const active = useSelector(getActiveBeachFilter);
 
     return(
         <div>
@@ -18,11 +21,17 @@ const BeachFilters = () => {
             
             <div className="beachesButtons">                
 
-                {beachFilters.map(filter => (
-                    <button key={filter.label} className="filteredBtn beachBtn" onClick={() => dispatch(filterCategory({key: filter.type, value: filter.value}))}>{t(filter.label)}</button>
+                {filters.map(({ type, value, label }) => (
+                    <button
+                        key={label}
+                        type="button"
+                        className="filteredBtn beachBtn"
+                        aria-pressed={active.key === type && active.value === value}
+                        onClick={() => dispatch(filterCategory({ key: type, value }))}
+                    >
+                        {t(label)}
+                    </button>
                 ))}
-
-                <button className="filteredBtn beachBtn" onClick={() => dispatch(filterCategory({key: null, value: "ALL"}))}>{t("show all")}</button>                
             </div>
         </div>
     )

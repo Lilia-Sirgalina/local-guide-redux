@@ -1,6 +1,7 @@
 import lidlImg from '../assets/supermarketPictures/lidl.webp'
 import carrefourImg from '../assets/supermarketPictures/carrefour.webp'
 import mercadonaImg from '../assets/supermarketPictures/mercadona.webp'
+import esclatImg from '../assets/supermarketPictures/esclat.webp'
 
 export const supermarkets = [
     {
@@ -35,5 +36,16 @@ export const supermarkets = [
             fr: "Mercadona est un supermarché moderne et bien organisé où vous pouvez faire vos courses quotidiennes en toute simplicité. Il propose des produits frais, fruits et légumes, une boulangerie, des plats préparés et des articles pour la maison, ainsi que des marques propres de qualité. Il se trouve à 7 km, soit environ 14 minutes en voiture.",
         },
         source: "https://share.google/keWClDF5NcZQOeIXl"
-    }    
+    },
+    {
+        id: "esclat",
+        name: "Esclat",
+        image: esclatImg,
+        description: {
+            es: "Esclat es un amplio y moderno supermercado situado en Palafolls, a 14 minutos en coche de nuestro alojamiento. Destaca por su variedad de productos frescos y de proximidad. Encontraréis carnicería, pescadería, frutería, panadería, pollos asados, una amplia selección de vinos y productos para el hogar y las mascotas. Dispone de aparcamiento, puntos de recarga para vehículos eléctricos y una gasolinera EsclatOil.",
+            en: "Esclat is a spacious and modern supermarket located in Palafolls, a 14-minute drive from our accommodation. It stands out for its variety of fresh and locally sourced products. You will find a butcher's counter, fish counter, fruit and vegetables, bakery, roast chickens, a wide selection of wines, household and pet products. It also offers parking, electric vehicle charging stations and an EsclatOil petrol station.",
+            fr: "Esclat est un supermarché spacieux et moderne situé à Palafolls, à 14 minutes en voiture de notre hébergement. Il se distingue par sa variété de produits frais et locaux. Vous y trouverez une boucherie, une poissonnerie, des fruits et légumes, une boulangerie, des poulets rôtis, un large choix de vins et des articles pour la maison et les animaux. Il dispose également d'un parking, de bornes de recharge électrique et d'une station-service EsclatOil."
+        },
+        source: "https://www.google.com/maps/search/?api=1&query=Esclat+Palafolls"
+    },    
 ]

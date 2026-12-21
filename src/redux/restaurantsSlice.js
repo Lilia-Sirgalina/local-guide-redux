@@ -8,12 +8,14 @@ export const restaurantsSlice = createSlice({
     name: 'restaurantsState',
 
     initialState: {
+        activeFilter: { key: null, value: 'ALL' },
         filteredRestaurants: allRestaurants,        
     },
 
     reducers: {        
         filterCategory: (state, action) => {
             const { key, value } = action.payload
+            state.activeFilter = { key, value }
 
             if (value === "ALL") {
                 state.filteredRestaurants = allRestaurants
@@ -27,6 +29,7 @@ export const restaurantsSlice = createSlice({
 })
 
 export const getFilteredRestaurants = state => state.restaurantsState.filteredRestaurants;
+export const getActiveRestaurantFilter = state => state.restaurantsState.activeFilter;
 
 export const { filterCategory} = restaurantsSlice.actions;
 export default restaurantsSlice.reducer
