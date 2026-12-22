@@ -42,7 +42,7 @@ export const activities = [
             en: "Located in Lloret de Mar, Omno Park is an outdoor leisure and adventure park offering activities for all ages. Younger children can enjoy inflatables, swimming pools, water games and ball pits, while older visitors will find treetop adventure courses, zip lines, laser tag, mini golf and drift trikes. A perfect place to have fun with the whole family surrounded by nature.",
             fr: "Situé à Lloret de Mar, Omno Park est un parc de loisirs et d'aventure en plein air proposant des activités pour tous les âges. Les plus petits pourront profiter de structures gonflables, de piscines, de jeux d'eau et de piscines à balles, tandis que les plus grands découvriront des parcours dans les arbres, des tyroliennes, du laser game, du minigolf et des tricycles de drift. Un endroit idéal pour s'amuser en famille au cœur de la nature."
         },
-        recommended: true,
+        recommended: false,
         website: "https://omnopark.com/",
         gps: "https://www.google.com/maps/dir/?api=1&destination=Omno+Park%2C+Lloret+de+Mar%2C+Spain"
     },

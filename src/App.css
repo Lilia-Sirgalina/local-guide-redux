@@ -133,6 +133,7 @@ h2, .cityTab {
 }
 
 .storeCardImage {
+    border-radius: 12px;
     max-width: 100%;
     height: auto;
     aspect-ratio: 280 / 150;
@@ -373,12 +374,31 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     background-image: url("./assets/plate1.jpg");    
 }
 
-.ActivitiesAndLeisure {
+.ActivitiesAndLeisure,
+.WalksAndParks {
     padding-top: 20px;
     box-sizing: border-box;
+}
+
+.ActivitiesAndLeisure {
     background-image:
         linear-gradient(rgb(0 0 0 / 25%), rgb(0 0 0 / 25%)),
         url(./assets/activNaturePictures/SPLASH-TOWER.webp);
+}
+
+.WalksAndParks .barcelonaCards {
+    max-width: 880px;
+    margin-inline: auto;
+}
+
+.WalksAndParks .barcelonaCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.WalksAndParks .barcelonaWebsiteLinks {
+    margin-top: auto;
 }
 
 .WalksAndParks {
@@ -483,6 +503,7 @@ span {
 .barcelonaCardImage {
     max-width: 100%;
     object-fit: cover;
+    border-radius: 12px;
 }
 
 .barcelonaNotes {
@@ -536,6 +557,7 @@ span {
     }
 
     .ActivitiesAndLeisure,
+    .WalksAndParks,
     .Barcelona,
     .Girona {
         padding: 12px;
@@ -543,6 +565,7 @@ span {
     }
 
     .ActivitiesAndLeisure .trashInfo,
+    .WalksAndParks .trashInfo,
     .Barcelona .trashInfo,
     .Girona .trashInfo {
         box-sizing: border-box;
@@ -552,6 +575,7 @@ span {
     }
 
     .ActivitiesAndLeisure .trashInfo,
+    .WalksAndParks .trashInfo,
     .Girona .trashInfo {
         margin-bottom: 0;
         border-radius: 20px;
@@ -561,7 +585,7 @@ span {
         margin-block: 14px;
     }
 
-    .ActivitiesAndLeisure .barcelonaCards {
+    :is(.ActivitiesAndLeisure, .WalksAndParks) .barcelonaCards {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
         justify-items: center;
@@ -573,27 +597,26 @@ span {
         align-items: center;
     }
 
-    .ActivitiesAndLeisure .barcelonaCard p {
+    :is(.ActivitiesAndLeisure, .WalksAndParks) .barcelonaCard p {
         text-align: start;
     }
 
-    .ActivitiesAndLeisure .barcelonaCard h3 {
+    :is(.ActivitiesAndLeisure, .WalksAndParks) .barcelonaCard h3 {
         margin-block: 8px 14px;
         text-wrap: balance;
     }
 
-    .ActivitiesAndLeisure .barcelonaCardImage {
+    :is(.ActivitiesAndLeisure, .WalksAndParks) .barcelonaCardImage {
         display: block;
         width: 100%;
-        border-radius: 10px;
     }
 
-    .ActivitiesAndLeisure .barcelonaWebsiteLinks {
+    :is(.ActivitiesAndLeisure, .WalksAndParks) .barcelonaWebsiteLinks {
         width: 100%;
         margin-top: auto;
     }
 
-    .ActivitiesAndLeisure .linkToGoogle {
+    :is(.ActivitiesAndLeisure, .WalksAndParks) .linkToGoogle {
         width: 100%;
     }
 

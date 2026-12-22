@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import TopActivitiesCarousel from './TopActivitiesCarousel';
-import ActivityCardContent from './ActivityCardContent';
+import ActivityCards from '../ActivityCards';
 import { activities } from '../../data/activities.jsx';
 
 const ActivitiesAndLeisure = () => {
@@ -24,13 +24,7 @@ const ActivitiesAndLeisure = () => {
                     </svg>
                 </h2>
             </div>
-            <div className='barcelonaCards'>
-                {activities.map(activity => (
-                    <article key={activity.id} className='barcelonaCard'>
-                        <ActivityCardContent activity={activity} />
-                    </article>
-                ))}
-            </div>
+            <ActivityCards items={activities} />
         </div>
     );
 };

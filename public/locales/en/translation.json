@@ -1,4 +1,6 @@
 {
+    "parking": "Parking",
+    "info walks": "In this section, you’ll find four nearby spots for a leisurely walk, a chance to reconnect with nature and spectacular views of the Costa Brava. Each of these charming places invites you to relax, take beautiful photos and enjoy your surroundings at your own pace.",
     "previous restaurant": "Previous restaurant",
     "next restaurant": "Next restaurant",
     "previous beach": "Previous beach",
@@ -51,7 +53,7 @@
     "info barcelona": "<p>In this section, you’ll find a selection of Barcelona’s most popular sights and must-see attractions, along with three one-day itineraries to help you plan your visit.</p><p>Barcelona is about an hour’s drive from our accommodation. Spending a day or two exploring this wonderful city is a must during your holiday. We recommend checking the official websites of the places you’d like to visit to see whether you need to buy tickets or book in advance.</p><p>You can get to Barcelona by car or take a train from Santa Susanna or Malgrat de Mar station.</p><p><strong>Important if you’re driving:</strong> Barcelona has a Low Emission Zone (ZBE) that restricts access for certain vehicles. If your vehicle is registered outside Spain, check the <requirements>entry requirements</requirements> and complete the mandatory registration before your visit if it applies to you.</p>",
     "active-nature": "Active&Nature",
     "shopping": "Shopping",
-    "3supermarkets": "3 nearest supermarkets",
+    "3supermarkets": "Nearby supermarkets",
     "google": "View on Google",
     "trash header": "Waste and Recycling",
     "trash description": "In Palafolls, it is mandatory to separate waste and dispose of it in the appropriate containers.",
