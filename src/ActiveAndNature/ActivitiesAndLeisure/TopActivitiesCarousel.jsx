@@ -14,17 +14,17 @@ const TopActivitiesCarousel = () => {
 
     return (
         <section className='barcelonaCard' aria-labelledby='activities-recommended'>
-            <h2 className='recommendedHeader' id='activities-recommended'>{t('recommended')}</h2>
-            <div className='barcelonaCarousel'>
+            <div className='recommendedCarouselHeader'>
                 <button type='button' className='btn' onClick={previous} aria-label={t('previous attraction')}>
                     <img src={prevBtn} alt='' width='32' />
                 </button>
-                <div aria-live='polite'>
-                    <ActivityCardContent activity={currentItem} />
-                </div>
+                <h2 className='recommendedHeader' id='activities-recommended'>{t('recommended')}</h2>
                 <button type='button' className='btn' onClick={next} aria-label={t('next attraction')}>
                     <img src={nextBtn} alt='' width='32' />
                 </button>
+            </div>
+            <div aria-live='polite'>
+                <ActivityCardContent activity={currentItem} />
             </div>
         </section>
     );

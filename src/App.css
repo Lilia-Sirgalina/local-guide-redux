@@ -249,6 +249,7 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     align-items: center;
 }
 
+.recommendedCarouselHeader,
 .beachCarouselHeader,
 .restaurantCarouselHeader {
     width: 100%;
@@ -258,6 +259,7 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     margin-bottom: 8px;
 }
 
+.recommendedCarouselHeader .btn,
 .beachCarouselHeader .btn,
 .restaurantCarouselHeader .btn {
     height: 44px;
@@ -374,6 +376,13 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     background-image: url("./assets/plate1.jpg");    
 }
 
+.Shopping {
+    background-image:
+        linear-gradient(rgb(0 0 0 / 25%), rgb(0 0 0 / 25%)),
+        url(./assets/supermarketPictures/welovebarcelona.webp);
+}
+
+.Shopping,
 .ActivitiesAndLeisure,
 .WalksAndParks {
     padding-top: 20px;
@@ -391,12 +400,22 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     margin-inline: auto;
 }
 
+.Shopping .barcelonaCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+    max-width: 1330px;
+    margin-inline: auto;
+    justify-items: center;
+}
+
+.Shopping .barcelonaCard,
 .WalksAndParks .barcelonaCard {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
+.Shopping .barcelonaWebsiteLinks,
 .WalksAndParks .barcelonaWebsiteLinks {
     margin-top: auto;
 }
@@ -429,6 +448,8 @@ span {
 }
 
 .barcelonaCard {
+    box-sizing: border-box;
+    width: min(100%, 430px);
     margin-top: 20px;
     border-radius: 20px;
     padding: 25px;
@@ -439,12 +460,6 @@ span {
     box-shadow: 
         0 8px 15px rgba(0, 0, 0, 0.1),
         0 20px 40px rgba(0, 0, 0, 0.12); 
-}
-
-.barcelonaCard {
-    box-sizing: border-box;
-    width: min(100%, 430px);
-    padding-inline: 8px;
 }
 
 .barcelonaCarousel {
@@ -463,7 +478,6 @@ span {
 
 .barcelonaCards .barcelonaCard {
     margin: 0;
-    padding-inline: 25px;
 }
 
 .excursionRow {
@@ -491,12 +505,12 @@ span {
 
 .gironaSight,
 .excursionCard li a,
-.excursionCard p a {
+.barcelonaCard p a {
     color: #15582b;
 }
 
 .excursionCard li a,
-.excursionCard p a {
+.barcelonaCard p a {
     text-decoration: underline;
 }
 
@@ -556,6 +570,7 @@ span {
         text-wrap: balance;
     }
 
+    .Shopping,
     .ActivitiesAndLeisure,
     .WalksAndParks,
     .Barcelona,
@@ -564,6 +579,7 @@ span {
         overflow-wrap: anywhere;
     }
 
+    .Shopping .trashInfo,
     .ActivitiesAndLeisure .trashInfo,
     .WalksAndParks .trashInfo,
     .Barcelona .trashInfo,
@@ -574,6 +590,7 @@ span {
         line-height: 1.5;
     }
 
+    .Shopping .trashInfo,
     .ActivitiesAndLeisure .trashInfo,
     .WalksAndParks .trashInfo,
     .Girona .trashInfo {
@@ -585,7 +602,7 @@ span {
         margin-block: 14px;
     }
 
-    :is(.ActivitiesAndLeisure, .WalksAndParks) .barcelonaCards {
+    :is(.ActivitiesAndLeisure, .WalksAndParks, .Shopping) .barcelonaCards {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
         justify-items: center;
@@ -597,26 +614,26 @@ span {
         align-items: center;
     }
 
-    :is(.ActivitiesAndLeisure, .WalksAndParks) .barcelonaCard p {
+    :is(.ActivitiesAndLeisure, .WalksAndParks, .Shopping) .barcelonaCard p {
         text-align: start;
     }
 
-    :is(.ActivitiesAndLeisure, .WalksAndParks) .barcelonaCard h3 {
+    :is(.ActivitiesAndLeisure, .WalksAndParks, .Shopping) .barcelonaCard h3 {
         margin-block: 8px 14px;
         text-wrap: balance;
     }
 
-    :is(.ActivitiesAndLeisure, .WalksAndParks) .barcelonaCardImage {
+    :is(.ActivitiesAndLeisure, .WalksAndParks, .Shopping) .barcelonaCardImage {
         display: block;
         width: 100%;
     }
 
-    :is(.ActivitiesAndLeisure, .WalksAndParks) .barcelonaWebsiteLinks {
+    :is(.ActivitiesAndLeisure, .WalksAndParks, .Shopping) .barcelonaWebsiteLinks {
         width: 100%;
         margin-top: auto;
     }
 
-    :is(.ActivitiesAndLeisure, .WalksAndParks) .linkToGoogle {
+    :is(.ActivitiesAndLeisure, .WalksAndParks, .Shopping) .linkToGoogle {
         width: 100%;
     }
 
@@ -657,23 +674,7 @@ span {
     }
 
     .top3beaches .barcelonaCard {
-        display: grid;
-        grid-template-columns: 44px minmax(0, 1fr) 44px;
-        align-items: center;
         margin: 4px 0 14px;
-    }
-
-    .top3beaches .barcelonaCard .recommendedHeader {
-        grid-area: 1 / 2;
-        font-size: clamp(17px, 5vw, 22px);
-    }
-
-    .top3beaches .barcelonaCarousel {
-        display: contents;
-    }
-
-    .top3beaches .barcelonaCarousel > div {
-        grid-area: 2 / 1 / 3 / -1;
     }
 
     .barcelonaCarousel .btn {
@@ -772,6 +773,7 @@ span {
         padding-top: 14px;
     }
 
+    .recommendedCarouselHeader .recommendedHeader,
     .beachCarouselHeader .recommendedHeader,
     .restaurantCarouselHeader .recommendedHeader {
         font-size: clamp(17px, 5vw, 22px);

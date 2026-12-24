@@ -11,14 +11,22 @@ const attractionNotes = [
 const BarcelonaCardContent = ({ attraction }) => {
     const { i18n, t } = useTranslation();
     const lang = i18n.language.split('-')[0];
-    const { name, image, description, websites = [] } = attraction;
+    const { name, image, description, schedule, websites = [], gps } = attraction;
+    const links = gps ? [...websites, { name: t('directions'), url: gps }] : websites;
     const notes = attractionNotes.filter(([flag]) => attraction[flag] === true);
 
     return (
         <>
             <h3>{name}</h3>
             {image && <img className='barcelonaCardImage' src={image} alt={name} width='280' height='150' />}
-            <p>{description[lang] || description.en}</p>
+            <p>
+                {description[lang] || description.en}
+                {schedule && (
+                    <> <a href={schedule.url} target='_blank' rel='noopener noreferrer'>
+                        {schedule[lang] || schedule.en}
+                    </a></>
+                )}
+            </p>
 
             {notes.length > 0 && (
                 <ul className='barcelonaNotes'>
@@ -26,9 +34,9 @@ const BarcelonaCardContent = ({ attraction }) => {
                 </ul>
             )}
 
-            {websites.length > 0 && (
+            {links.length > 0 && (
                 <div className='barcelonaWebsiteLinks'>
-                    {websites.map(({ name, url }) => (
+                    {links.map(({ name, url }) => (
                         <a
                             key={url}
                             className='linkToGoogle colorRestaurantsLink googleLink'

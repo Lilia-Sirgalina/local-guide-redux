@@ -17,6 +17,7 @@ import campNou from '../assets/barcelonaPictures/camp-nou.webp'
 export const barcelona = [
     {
         id: "sagrada-familia",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Bas%C3%ADlica+de+la+Sagrada+Fam%C3%ADlia%2C+Barcelona%2C+Spain",
         name: "Sagrada Familia",
         image: sagradaFamilia,
         description: {
@@ -38,6 +39,7 @@ export const barcelona = [
     },
     {
         id: "park-guell",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Park+G%C3%BCell%2C+Barcelona%2C+Spain",
         name: "Parque Güell",
         image: parkGuell,
         description: {
@@ -60,6 +62,7 @@ export const barcelona = [
     },
     {
         id: "rambla-boqueria",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Mercat+de+la+Boqueria%2C+La+Rambla%2C+Barcelona%2C+Spain",
         name: "La Rambla y el Mercado de la Boquería",
         image: laRambla,
         description: {
@@ -81,6 +84,7 @@ export const barcelona = [
     },
     {
         id: "casa-batllo-casa-mila",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Casa+Batll%C3%B3%2C+Barcelona%2C+Spain",
         name: "Casa Batlló y Casa Milà (La Pedrera)",
         image: casaBatlloMila,
         description: {
@@ -106,6 +110,7 @@ export const barcelona = [
     },
     {
         id: "barri-gotic-catedral",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Catedral+de+Barcelona%2C+Barcelona%2C+Spain",
         name: "Barrio Gótico y Catedral de Barcelona",
         image: catedralBarcelona,
         description: {
@@ -127,6 +132,7 @@ export const barcelona = [
     },
     {
         id: "ciutadella-arc-triomf",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Parc+de+la+Ciutadella%2C+Barcelona%2C+Spain",
         name: "Parque de la Ciudadela y Arco del Triunfo",
         image: arcDeTriomf,
         description: {
@@ -148,6 +154,7 @@ export const barcelona = [
     },
     {
         id: "zoo-barcelona",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Zoo+de+Barcelona%2C+Barcelona%2C+Spain",
         name: "Zoo de Barcelona",
         image: zoo,
         description: {
@@ -169,12 +176,19 @@ export const barcelona = [
     },
     {
         id: "palau-nacional-font-magica",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Museu+Nacional+d%E2%80%99Art+de+Catalunya%2C+Palau+Nacional%2C+Barcelona%2C+Spain",
         name: "Palacio Nacional y Fuente Mágica de Montjuïc",
         image: palauNacional,
         description: {
-            es: "El majestuoso Palacio Nacional, construido para la Exposición Internacional de 1929, alberga el Museo Nacional de Arte de Cataluña y ofrece magníficas vistas panorámicas de Barcelona. Tras disfrutar del paisaje, bajad por las escalinatas hasta la Fuente Mágica de Montjuïc, situada a pocos minutos a pie, donde podréis disfrutar de un espectáculo gratuito de agua, luces y música. Consultad previamente los horarios del espectáculo.",
-            en: "The majestic Palau Nacional, built for the 1929 International Exhibition, houses the National Art Museum of Catalonia and offers magnificent panoramic views of Barcelona. After enjoying the scenery, walk down the grand stairways to the Magic Fountain of Montjuïc, just a few minutes away, where you can enjoy a free water, light and music show. Check the show schedule in advance.",
-            fr: "Le majestueux Palau Nacional, construit pour l’Exposition internationale de 1929, abrite le Musée national d’art de Catalogne et offre de magnifiques vues panoramiques sur Barcelone. Après avoir admiré le paysage, descendez les grands escaliers jusqu’à la Fontaine magique de Montjuïc, située à quelques minutes à pied, où vous pourrez profiter d’un spectacle gratuit d’eau, de lumières et de musique. Consultez les horaires du spectacle à l’avance."
+            es: "El majestuoso Palacio Nacional, construido para la Exposición Internacional de 1929, alberga el Museo Nacional de Arte de Cataluña y ofrece magníficas vistas panorámicas de Barcelona. Tras disfrutar del paisaje, bajad por las escalinatas hasta la Fuente Mágica de Montjuïc, situada a pocos minutos a pie, donde podréis disfrutar de un espectáculo gratuito de agua, luces y música.",
+            en: "The majestic Palau Nacional, built for the 1929 International Exhibition, houses the National Art Museum of Catalonia and offers magnificent panoramic views of Barcelona. After enjoying the scenery, walk down the grand stairways to the Magic Fountain of Montjuïc, just a few minutes away, where you can enjoy a free water, light and music show.",
+            fr: "Le majestueux Palau Nacional, construit pour l’Exposition internationale de 1929, abrite le Musée national d’art de Catalogne et offre de magnifiques vues panoramiques sur Barcelone. Après avoir admiré le paysage, descendez les grands escaliers jusqu’à la Fontaine magique de Montjuïc, située à quelques minutes à pied, où vous pourrez profiter d’un spectacle gratuit d’eau, de lumières et de musique."
+        },
+        schedule: {
+            url: "https://www.barcelona.cat/es/que-hacer-en-bcn/fuente-magica/horarios-de-la-fuente-magica",
+            es: "Consultad previamente los horarios del espectáculo.",
+            en: "Check the show schedule in advance.",
+            fr: "Consultez les horaires du spectacle à l’avance."
         },
         advanceBooking: false,
         free: true,
@@ -190,6 +204,7 @@ export const barcelona = [
     },    
     {
         id: "santa-maria-del-mar",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Bas%C3%ADlica+de+Santa+Maria+del+Mar%2C+Barcelona%2C+Spain",
         name: "Basílica de Santa María del Mar",
         image: basilica,
         description: {
@@ -211,6 +226,7 @@ export const barcelona = [
     },
     {
         id: "aquarium-barcelona",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=L%E2%80%99Aqu%C3%A0rium+de+Barcelona%2C+Barcelona%2C+Spain",
         name: "Acuario de Barcelona",
         image: acuarium,
         description: {
@@ -232,6 +248,7 @@ export const barcelona = [
     },
     {
         id: "cosmocaixa",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Museu+de+la+Ci%C3%A8ncia+CosmoCaixa%2C+Barcelona%2C+Spain",
         name: "CosmoCaixa – Museo de la Ciencia",
         image: cosmoCaixa,
         description: {
@@ -253,6 +270,7 @@ export const barcelona = [
     },
     {
         id: "teleferic-castell-montjuic",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Telef%C3%A8ric+de+Montju%C3%AFc%2C+Avinguda+de+Miramar+30%2C+Barcelona%2C+Spain",
         name: "Teleférico y Castillo de Montjuïc",
         image: telefericoMontjuic,
         description: {
@@ -278,6 +296,7 @@ export const barcelona = [
     },
     {
         id: "tibidabo",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Parc+d%E2%80%99Atraccions+Tibidabo%2C+Barcelona%2C+Spain",
         name: "Tibidabo",
         image: tibidabo,
         description: {
@@ -303,6 +322,7 @@ export const barcelona = [
     },
     {
         id: "camp-nou",
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Spotify+Camp+Nou%2C+Barcelona%2C+Spain",
         name: "Spotify Camp Nou y Museo del FC Barcelona",
         image: campNou,
         description: {
