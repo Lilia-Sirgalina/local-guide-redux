@@ -19,7 +19,7 @@ function Layout({ children }) {
                 <Link to="/beaches" className="link" onClick={closeMenu}>{t("beaches")}</Link>
                 <Link to="/restaurants" className="link" onClick={closeMenu}>{t("restaurants")}</Link>
                 <Link to="/barcelona" className="link" onClick={closeMenu}>{t("bcn")}</Link>
-                <Link to="/active" className="link" onClick={closeMenu}>{t("active-nature")}</Link>
+                <Link to="/activities" className="link" onClick={closeMenu}>{t("active-nature")}</Link>
                 <Link to="/shopping" className="link" onClick={closeMenu}>{t("shopping")}</Link>
             </nav>
 

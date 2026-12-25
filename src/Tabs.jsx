@@ -1,7 +1,13 @@
-import { useState } from 'react';
+import { matchPath, useLocation, useNavigate } from 'react-router';
 
 const Tabs = ({ tabs, label }) => {
-    const [activeTab, setActiveTab] = useState(tabs[0].id);
+    const { pathname } = useLocation();
+    const navigate = useNavigate();
+    const activeTab = tabs.find(tab => matchPath(tab.path, pathname))?.id ?? tabs[0].id;
+
+    const selectTab = (tab) => {
+        if (tab.id !== activeTab) navigate(tab.path);
+    };
 
     const handleTabKeyDown = (event) => {
         const otherTabIndex = activeTab === tabs[0].id ? 1 : 0;
@@ -15,14 +21,14 @@ const Tabs = ({ tabs, label }) => {
         if (typeof nextIndex !== 'number') return;
 
         event.preventDefault();
-        setActiveTab(tabs[nextIndex].id);
+        selectTab(tabs[nextIndex]);
         event.currentTarget.children[nextIndex].focus();
     };
 
     return (
         <div>
             <div className='header cityTabs' role='tablist' aria-label={label} onKeyDown={handleTabKeyDown}>
-                {tabs.map(({ id, name }) => (
+                {tabs.map(({ id, name }, index) => (
                     <button
                         key={id}
                         type='button'
@@ -32,7 +38,7 @@ const Tabs = ({ tabs, label }) => {
                         aria-controls={`${id}-panel`}
                         aria-selected={activeTab === id}
                         tabIndex={activeTab === id ? 0 : -1}
-                        onClick={() => setActiveTab(id)}
+                        onClick={() => selectTab(tabs[index])}
                     >
                         {name}
                     </button>
