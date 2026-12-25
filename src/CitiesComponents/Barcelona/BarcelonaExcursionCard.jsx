@@ -1,3 +1,6 @@
+import { useState } from 'react';
+import { barcelona } from '../../data/barcelona.jsx';
+import BarcelonaModal from './BarcelonaModal';
 import { useTranslation } from 'react-i18next';
 import { barcelonaExcursions } from '../../data/barcelonaExcursions.jsx';
 import useCarousel from '../../hooks/useCarousel.js';
@@ -10,6 +13,22 @@ const BarcelonaExcursionCard = () => {
     const { name, image, description, routes, itinerary, practicalInfo, warning, website } = excursion;
     const language = i18n.language.split('-')[0];
     const lang = name[language] ? language : 'en';
+    const [selected, setSelected] = useState(null);
+
+    const renderPlace = part => {
+        if (!part.name) return part[lang] ?? part;
+        const label = part.name[lang] ?? part.name;
+        const place = barcelona.find(item => item.id === part.attractionId);
+        if (place) {
+            return (
+                <button key={label} type='button' className='attractionLink' aria-haspopup='dialog'
+                    onClick={() => setSelected(place)}>{label}</button>
+            );
+        }
+        return part.url ? (
+            <a key={part.url} href={part.url} target='_blank' rel='noopener noreferrer'>{label}</a>
+        ) : label;
+    };
 
     return (
         <article className='barcelonaCard excursionCard'>
@@ -28,13 +47,7 @@ const BarcelonaExcursionCard = () => {
             {itinerary?.map(({ title, content, transfer }) => (
                 <div key={title.en}>
                     <strong>{title[lang]}</strong>
-                    <p>
-                        {content.map(part => part.url ? (
-                            <a key={part.url} href={part.url} target='_blank' rel='noopener noreferrer'>
-                                {part.name[lang] ?? part.name}
-                            </a>
-                        ) : part[lang] ?? part)}
-                    </p>
+                    <p>{content.map(renderPlace)}</p>
                     {transfer && <p>{transfer[lang]}</p>}
                 </div>
             ))}
@@ -58,6 +71,7 @@ const BarcelonaExcursionCard = () => {
                     </a>
                 </div>
             )}
+            {selected && <BarcelonaModal attraction={selected} onClose={() => setSelected(null)} />}
         </article>
     );
 };

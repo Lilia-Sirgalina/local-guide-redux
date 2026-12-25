@@ -23,9 +23,9 @@ const Home = () => {
                 
                 <div className='storeCard'>
                     <div className='storeCardHeader'>
-                        <button className='btn' onClick={previous}><img src={prevBtn} alt="prev button" width="40px" /></button> 
+                        <button className='btn' onClick={previous}><img src={prevBtn} alt="prev button" width="32" /></button>
                         <h3>{name}</h3>
-                        <button className='btn' onClick={next}><img src={nextBtn} alt="next button" width="40px" /></button> 
+                        <button className='btn' onClick={next}><img src={nextBtn} alt="next button" width="32" /></button>
                     </div>
                     <img className='storeCardImage' src={image} alt={name} width='280' height='150' />
                     <p>{description?.[lang] || description?.en}</p>

@@ -106,48 +106,12 @@ h2, .cityTab {
     gap: 20px;     
 }
 
-.storeCard {
-    box-sizing: border-box;
-    width: min(100% - 24px, 350px);
-    margin-block: 20px;
-    overflow-wrap: anywhere;
-    border-radius: 20px;
-    padding: 12px clamp(12px, 5vw, 25px) 24px;
-    font-family: "Montserrat", sans-serif; 
-    text-align: center;   
-    background-color: rgba(239, 243, 245, 0.9);   
-    box-shadow: 
-        0 8px 15px rgba(0, 0, 0, 0.1),
-        0 20px 40px rgba(0, 0, 0, 0.12);    
-}
-
-.storeCardHeader {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    align-items: center;
-    margin-bottom: 12px;
+.supermarkets {
+    margin-bottom: 20px;
 }
 
 .storeCardHeader h3 {
     margin: 0;
-}
-
-.storeCardImage {
-    border-radius: 12px;
-    max-width: 100%;
-    height: auto;
-    aspect-ratio: 280 / 150;
-    object-fit: cover;
-}
-
-.storeCard p {
-    line-height: 1.5;
-}
-
-.storeCard .linkToGoogle {
-    display: inline-block;
-    box-sizing: border-box;
-    max-width: 100%;
 }
 
 h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
@@ -221,6 +185,7 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     justify-items: center;
 }
 
+.storeCard,
 .beachesCard,
 .restaurantsCard {
     box-sizing: border-box;
@@ -237,11 +202,13 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
         0 20px 40px rgba(0, 0, 0, 0.12);    
 }
 
+.supermarkets,
 .Beaches .top3beaches,
 .Restaurants .top3beaches {
     padding: 20px 12px 0;
 }
 
+.storeCard,
 .beachesCard, .beachSlide,
 .restaurantsCard, .restaurantSlide {
     display: flex;
@@ -249,6 +216,7 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     align-items: center;
 }
 
+.storeCardHeader,
 .recommendedCarouselHeader,
 .beachCarouselHeader,
 .restaurantCarouselHeader {
@@ -259,6 +227,7 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     margin-bottom: 8px;
 }
 
+.storeCardHeader .btn,
 .recommendedCarouselHeader .btn,
 .beachCarouselHeader .btn,
 .restaurantCarouselHeader .btn {
@@ -271,6 +240,7 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     text-wrap: balance;
 }
 
+.storeCardImage,
 .beachPhoto,
 .restaurantPhoto {
     width: 100%;
@@ -280,6 +250,7 @@ h3, h4, .barcelonaNotes, .Girona .excursionCard h2 {
     border-radius: 12px;
 }
 
+.storeCard .googleLink,
 .beachesCard .googleLinkBeach,
 .restaurantsCard .googleLink {
     margin-top: auto;
@@ -489,6 +460,70 @@ span {
     width: min(100%, 760px);
     margin-inline: auto;
     line-height: 1.5;
+}
+
+.attractionLink {
+    background: none;
+    padding: 0;
+    border: 0;
+    font: inherit;
+    color: #15582b;
+    text-decoration: underline;
+    cursor: pointer;
+    max-width: 100%;
+}
+
+html:has(.attractionModal[open]) {
+    overflow: hidden;
+}
+
+.attractionModal {
+    width: min(430px, 100% - 24px);
+    max-height: 90dvh;
+    padding: 0;
+    border: 0;
+    border-radius: 20px;
+    overscroll-behavior: contain;
+}
+
+.attractionModal::backdrop {
+    background: rgb(0 0 0 / 55%);
+}
+
+.attractionModal .barcelonaCard {
+    margin: 0;
+    padding: 12px 20px 24px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.attractionModal h3 {
+    margin: 0 0 14px;
+}
+
+.modalClose {
+    position: sticky;
+    top: 8px;
+    display: block;
+    margin-left: auto;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #EA0558;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .attractionModal[open] {
+        animation: showAttraction 180ms ease-out;
+    }
+
+    @keyframes showAttraction {
+        from { opacity: 0; transform: translateY(8px); }
+    }
 }
 
 .excursionCard .barcelonaNotes {
@@ -768,6 +803,7 @@ span {
         line-height: 1.5;
     }
 
+    .supermarkets,
     .Beaches .top3beaches,
     .Restaurants .top3beaches {
         padding-top: 14px;
@@ -805,16 +841,19 @@ span {
         padding-block: 14px;
     }
 
+    .storeCard,
     .beachesCard,
     .restaurantsCard {
         padding: 16px;
     }
 
+    .storeCard p,
     .beachesCard p,
     .restaurantsCard > p, .restaurantSlide > p {
         text-align: start;
     }
 
+    .storeCard .googleLink,
     .beachesCard .googleLinkBeach,
     .restaurantsCard .googleLink {
         width: 100%;

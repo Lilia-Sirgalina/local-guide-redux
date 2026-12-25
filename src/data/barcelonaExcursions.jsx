@@ -4,12 +4,12 @@ const catalunya = {
     name: "Plaça de Catalunya",
     url: "https://www.google.com/maps/search/?api=1&query=Plaça+de+Catalunya+Barcelona"
 };
-const rambla = { name: "La Rambla", url: "https://www.google.com/maps/search/?api=1&query=La+Rambla+Barcelona" };
+const rambla = { name: "La Rambla", attractionId: "rambla-boqueria" };
 const reial = { name: "Plaça Reial", url: "https://www.google.com/maps/search/?api=1&query=Plaça+Reial+Barcelona" };
 const portVell = { name: "Port Vell", url: "https://www.portvellbcn.cat/" };
 const boqueria = {
     name: { es: "Mercado de la Boquería", en: "La Boqueria Market", fr: "Marché de la Boqueria" },
-    url: "https://www.boqueria.barcelona/"
+    attractionId: "rambla-boqueria"
 };
 const columbus = {
     name: { es: "Monumento a Colón", en: "Columbus Monument", fr: "Monument à Christophe Colomb" },
@@ -17,19 +17,19 @@ const columbus = {
 };
 const aquarium = {
     name: { es: "Aquàrium de Barcelona", en: "Barcelona Aquarium", fr: "Aquarium de Barcelone" },
-    url: "https://www.aquariumbcn.com/"
+    attractionId: "aquarium-barcelona"
 };
 const basilica = {
     name: { es: "Basílica de Santa Maria del Mar", en: "Basilica of Santa Maria del Mar", fr: "Basilique Santa Maria del Mar" },
-    url: "https://www.santamariadelmar.barcelona/"
+    attractionId: "santa-maria-del-mar"
 };
 const cathedral = {
     name: { es: "Catedral de Barcelona", en: "Barcelona Cathedral", fr: "Cathédrale de Barcelone" },
-    url: "https://catedralbcn.org/"
+    attractionId: "barri-gotic-catedral"
 };
 const gothicQuarter = {
     name: { es: "Barrio Gótico", en: "Gothic Quarter", fr: "Quartier gothique" },
-    url: "https://www.google.com/maps/search/?api=1&query=Barri+Gòtic+Barcelona"
+    attractionId: "barri-gotic-catedral"
 };
 
 export const barcelonaExcursions = [
@@ -181,9 +181,9 @@ export const barcelonaExcursions = [
             {
                 title: { es: "Ruta de la mañana", en: "Morning route", fr: "Itinéraire du matin" },
                 content: [
-                    { name: "Casa Batlló", url: "https://www.casabatllo.es/" },
+                    { name: "Casa Batlló", attractionId: "casa-batllo-casa-mila" },
                     " → ",
-                    { name: "Casa Milà (La Pedrera)", url: "https://www.lapedrera.com/" },
+                    { name: "Casa Milà (La Pedrera)", attractionId: "casa-batllo-casa-mila" },
                     {
                         es: " → Traslado a la Sagrada Família.",
                         en: " → Travel to the Sagrada Família.",
@@ -207,9 +207,9 @@ export const barcelonaExcursions = [
             {
                 title: { es: "Ruta de la tarde", en: "Afternoon route", fr: "Itinéraire de l’après-midi" },
                 content: [
-                    { name: "Sagrada Família", url: "https://sagradafamilia.org/" },
+                    { name: "Sagrada Família", attractionId: "sagrada-familia" },
                     " → ",
-                    { name: "Park Güell", url: "https://parkguell.barcelona/" },
+                    { name: "Park Güell", attractionId: "park-guell" },
                     "."
                 ],
                 transfer: {

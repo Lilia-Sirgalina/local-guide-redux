@@ -3,14 +3,14 @@ import { Trans, useTranslation } from 'react-i18next';
 const link = href => <a href={href} target='_blank' rel='noopener noreferrer' />;
 
 const links = {
-    cathedral: link('https://catedraldegirona.cat/es/'),
-    houses: link('https://web2.girona.cat/turisme/esp/monuments_onyar.php'),
+    cathedral: link('https://share.google/nInEaIIoxD8nn3oHC'),
+    houses: link('https://maps.app.goo.gl/8X4BKmERDwf7XfKZ8'),
     bridge: link('https://www.google.com/maps/search/?api=1&query=Pont+de+les+Peixateries+Velles+Girona'),
-    quarter: <span className='gironaSight' />,
-    baths: link('https://www.banysarabs.cat/'),
-    gardens: link('https://www.google.com/maps/search/?api=1&query=Jardins+dels+Alemanys+Girona'),
-    monastery: link('https://visitmuseum.gencat.cat/es/museo/museu-d-arqueologia-de-catalunya-girona'),
-    walls: link('https://web2.girona.cat/turisme/esp/monuments_muralla.php'),
+    quarter: link('https://share.google/YO7RI37I074Tot41B'),
+    baths: link('https://share.google/NtZ52aRLHHsAM69l1'),
+    gardens: link('https://maps.app.goo.gl/BcHhD6Ym7yzo9mnv9'),
+    monastery: link('https://share.google/ByvQjj4uLCcLziToh'),
+    walls: link('https://maps.app.goo.gl/a1tt1cDKp1Xoj2Ri8'),
     square: link('https://maps.app.goo.gl/htjxKQ42suzRsvDH8'),
 };
 

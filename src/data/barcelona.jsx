@@ -17,7 +17,6 @@ import campNou from '../assets/barcelonaPictures/camp-nou.webp'
 export const barcelona = [
     {
         id: "sagrada-familia",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Bas%C3%ADlica+de+la+Sagrada+Fam%C3%ADlia%2C+Barcelona%2C+Spain",
         name: "Sagrada Familia",
         image: sagradaFamilia,
         description: {
@@ -35,11 +34,11 @@ export const barcelona = [
                 name: "Sagrada Familia",
                 url: "https://sagradafamilia.org/"
             }
-        ]    
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Bas%C3%ADlica+de+la+Sagrada+Fam%C3%ADlia%2C+Barcelona%2C+Spain"
     },
     {
         id: "park-guell",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Park+G%C3%BCell%2C+Barcelona%2C+Spain",
         name: "Parque Güell",
         image: parkGuell,
         description: {
@@ -57,12 +56,12 @@ export const barcelona = [
                 name: "Parque Güell",
                 url: "https://parkguell.barcelona/"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Park+G%C3%BCell%2C+Barcelona%2C+Spain"
         
     },
     {
         id: "rambla-boqueria",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Mercat+de+la+Boqueria%2C+La+Rambla%2C+Barcelona%2C+Spain",
         name: "La Rambla y el Mercado de la Boquería",
         image: laRambla,
         description: {
@@ -80,11 +79,11 @@ export const barcelona = [
                 name: "la Boquería",
                 url: "https://www.boqueria.barcelona/"
             }
-        ]        
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Mercat+de+la+Boqueria%2C+La+Rambla%2C+Barcelona%2C+Spain"
     },
     {
         id: "casa-batllo-casa-mila",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Casa+Batll%C3%B3%2C+Barcelona%2C+Spain",
         name: "Casa Batlló y Casa Milà (La Pedrera)",
         image: casaBatlloMila,
         description: {
@@ -106,11 +105,11 @@ export const barcelona = [
                 name: "Casa Milà",
                 url: "https://www.lapedrera.com/"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Casa+Batll%C3%B3%2C+Barcelona%2C+Spain"
     },
     {
         id: "barri-gotic-catedral",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Catedral+de+Barcelona%2C+Barcelona%2C+Spain",
         name: "Barrio Gótico y Catedral de Barcelona",
         image: catedralBarcelona,
         description: {
@@ -128,11 +127,11 @@ export const barcelona = [
                 name: "Catedral de Barcelona",
                 url: "https://catedralbcn.org/"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Catedral+de+Barcelona%2C+Barcelona%2C+Spain"
     },
     {
         id: "ciutadella-arc-triomf",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Parc+de+la+Ciutadella%2C+Barcelona%2C+Spain",
         name: "Parque de la Ciudadela y Arco del Triunfo",
         image: arcDeTriomf,
         description: {
@@ -150,11 +149,11 @@ export const barcelona = [
                 name: "Parque de la Ciudadela",
                 url: "https://patrimoni.gencat.cat/es/coleccion/la-ciutadella"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Parc+de+la+Ciutadella%2C+Barcelona%2C+Spain"
     },
     {
         id: "zoo-barcelona",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Zoo+de+Barcelona%2C+Barcelona%2C+Spain",
         name: "Zoo de Barcelona",
         image: zoo,
         description: {
@@ -172,11 +171,11 @@ export const barcelona = [
                 name: "Zoo de Barcelona",
                 url: "https://www.zoobarcelona.cat/"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Zoo+de+Barcelona%2C+Barcelona%2C+Spain"
     },
     {
         id: "palau-nacional-font-magica",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Museu+Nacional+d%E2%80%99Art+de+Catalunya%2C+Palau+Nacional%2C+Barcelona%2C+Spain",
         name: "Palacio Nacional y Fuente Mágica de Montjuïc",
         image: palauNacional,
         description: {
@@ -200,11 +199,11 @@ export const barcelona = [
                 name: "Palacio Nacional (MNAC)",
                 url: "https://www.museunacional.cat/"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Museu+Nacional+d%E2%80%99Art+de+Catalunya%2C+Palau+Nacional%2C+Barcelona%2C+Spain"
     },    
     {
         id: "santa-maria-del-mar",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Bas%C3%ADlica+de+Santa+Maria+del+Mar%2C+Barcelona%2C+Spain",
         name: "Basílica de Santa María del Mar",
         image: basilica,
         description: {
@@ -222,11 +221,11 @@ export const barcelona = [
                 name: "Basílica de Santa María del Mar",
                 url: "https://www.santamariadelmar.barcelona/"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Bas%C3%ADlica+de+Santa+Maria+del+Mar%2C+Barcelona%2C+Spain"
     },
     {
         id: "aquarium-barcelona",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=L%E2%80%99Aqu%C3%A0rium+de+Barcelona%2C+Barcelona%2C+Spain",
         name: "Acuario de Barcelona",
         image: acuarium,
         description: {
@@ -244,11 +243,11 @@ export const barcelona = [
                 name: "Acuario de Barcelona",
                 url: "https://www.aquariumbcn.com/"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=L%E2%80%99Aqu%C3%A0rium+de+Barcelona%2C+Barcelona%2C+Spain"
     },
     {
         id: "cosmocaixa",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Museu+de+la+Ci%C3%A8ncia+CosmoCaixa%2C+Barcelona%2C+Spain",
         name: "CosmoCaixa – Museo de la Ciencia",
         image: cosmoCaixa,
         description: {
@@ -266,11 +265,11 @@ export const barcelona = [
                 name: "CosmoCaixa",
                 url: "https://cosmocaixa.org/"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Museu+de+la+Ci%C3%A8ncia+CosmoCaixa%2C+Barcelona%2C+Spain"
     },
     {
         id: "teleferic-castell-montjuic",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Telef%C3%A8ric+de+Montju%C3%AFc%2C+Avinguda+de+Miramar+30%2C+Barcelona%2C+Spain",
         name: "Teleférico y Castillo de Montjuïc",
         image: telefericoMontjuic,
         description: {
@@ -292,11 +291,11 @@ export const barcelona = [
                 name: "Castillo de Montjuïc",
                 url: "https://ajuntament.barcelona.cat/castelldemontjuic/"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Telef%C3%A8ric+de+Montju%C3%AFc%2C+Avinguda+de+Miramar+30%2C+Barcelona%2C+Spain"
     },
     {
         id: "tibidabo",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Parc+d%E2%80%99Atraccions+Tibidabo%2C+Barcelona%2C+Spain",
         name: "Tibidabo",
         image: tibidabo,
         description: {
@@ -318,11 +317,11 @@ export const barcelona = [
                 name: "Templo del Sagrado Corazón",
                 url: "https://tibidabo.salesianos.edu/"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Parc+d%E2%80%99Atraccions+Tibidabo%2C+Barcelona%2C+Spain"
     },
     {
         id: "camp-nou",
-        gps: "https://www.google.com/maps/dir/?api=1&destination=Spotify+Camp+Nou%2C+Barcelona%2C+Spain",
         name: "Spotify Camp Nou y Museo del FC Barcelona",
         image: campNou,
         description: {
@@ -340,7 +339,8 @@ export const barcelona = [
                 name: "Spotify Camp Nou & Barça Museum",
                 url: "https://www.fcbarcelona.com/en/tickets/camp-nou-experience"
             }
-        ]
+        ],
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Spotify+Camp+Nou%2C+Barcelona%2C+Spain"
     },
     
 ]
