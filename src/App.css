@@ -44,11 +44,39 @@ h1 {
 }
 
 .langBtn {    
+    position: relative;
+    background: transparent;
+    color: #212020;
+    padding: 0 0.5em;
+    min-height: 44px;
     border: none;    
     font-family: "Montserrat", sans-serif;
     font-weight: 600;
     font-size: 20px;
     cursor: pointer;
+}
+
+.langBtn[aria-pressed='true'],
+.langBtn:focus-visible {
+    color: #EA0558;
+}
+
+@media (hover: hover) {
+    .langBtn:hover {
+        color: #EA0558;
+    }
+}
+
+.langBtn + .langBtn::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 0.2em;
+    height: 0.2em;
+    border-radius: 50%;
+    background: #212020;
 }
 
 .langContainer {    

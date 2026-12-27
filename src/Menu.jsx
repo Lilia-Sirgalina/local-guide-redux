@@ -5,6 +5,7 @@ import closeButton from './assets/close-menu.png'
 const Menu = ({ menuOpen, openMenu, closeMenu }) => {
 
     const {i18n, t} = useTranslation();
+    const activeLanguage = (i18n.resolvedLanguage || i18n.language).split('-')[0];
   
     return(
         <div className='headLine'>
@@ -25,9 +26,17 @@ const Menu = ({ menuOpen, openMenu, closeMenu }) => {
             </div>
         
             <div className='langContainer'>
-                <button className='langBtn' onClick={() => i18n.changeLanguage('en')}>EN /</button>
-                <button className='langBtn' onClick={() => i18n.changeLanguage('fr')}>FR /</button>
-                <button className='langBtn' onClick={() => i18n.changeLanguage('es')}>ES</button>                
+                {['en', 'fr', 'es'].map(lang => (
+                    <button
+                        key={lang}
+                        type='button'
+                        className='langBtn'
+                        aria-pressed={activeLanguage === lang}
+                        onClick={() => i18n.changeLanguage(lang)}
+                    >
+                        {lang.toUpperCase()}
+                    </button>
+                ))}
             </div>
         </div>      
     )
