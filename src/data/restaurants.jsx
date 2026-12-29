@@ -92,25 +92,6 @@ export const restaurants = [
         source: "https://share.google/VIP9TzerAQ8M5ekar"
     },    
     {
-        id: "miss korea",
-        name: "Restaurante buffet Miss Korea Santa Susanna",            
-        image: missKorea,
-        description: {
-            es: "El Restaurante Buffet Miss Korea en Santa Susanna es un restaurante tipo buffet donde podéis disfrutar de una gran variedad de platos asiáticos. Ofrece sushi, comida coreana, china y japonesa, además de platos preparados al momento. Es una opción ideal para probar diferentes sabores en un ambiente informal y familiar. Se encuentra a unos 13 minutos en coche.",
-            en: "Miss Korea Buffet Restaurant in Santa Susanna is a buffet-style restaurant where you can enjoy a wide variety of Asian dishes. It offers sushi, Korean, Chinese, and Japanese food, as well as dishes prepared on the spot. It is an ideal place to try different flavors in a relaxed, family-friendly atmosphere. It is about a 13-minute drive away.",
-            fr: "Le restaurant buffet Miss Korea à Santa Susanna est un restaurant de type buffet où l’on peut profiter d’un large choix de plats asiatiques. Il propose des sushis, de la cuisine coréenne, chinoise et japonaise, ainsi que des plats préparés sur place. C’est une excellente option pour découvrir différentes saveurs dans une ambiance détendue et familiale. Il se trouve à environ 13 minutes en voiture."
-        },
-        price: "20-30 €",        
-        onlyLunch: false,
-        lunchAndDinner: true,        
-        chinese: true,
-        mediterranean: false,
-        localFood: false,        
-        howNear: "10-15 min",
-        rating: "3,6/5",
-        source: "https://share.google/AnxNdFRqY8EtFTJIQ"
-    },    
-    {
         id: "el reno",
         name: "Restaurant El Reno",            
         image: elReno,
