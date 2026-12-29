@@ -783,6 +783,18 @@ html:has(.attractionModal[open]) {
     }
 
     
+    .headLine {
+        align-items: center;
+        padding-block: 10px 16px;
+    }
+
+    .heading h1 {
+        width: min-content;
+        margin: 0 auto;
+        font-size: clamp(24px, 9vw, 34px);
+        line-height: 1.2;
+    }
+
     .mobileMenuBtn {
         display: flex;
         align-items: center;
@@ -804,12 +816,9 @@ html:has(.attractionModal[open]) {
         z-index: 10;
     }
 
-    h1 {
-        font-size: 34px;
-    }
-
-    .langBtn {       
-        font-size: 15px;    
+    .langBtn {
+        font-size: clamp(12px, 4vw, 15px);
+        padding-inline: 0.4em;
     }
 
     h2, .cityTab {

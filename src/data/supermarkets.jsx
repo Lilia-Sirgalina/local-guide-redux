@@ -13,7 +13,7 @@ export const supermarkets = [
             en: "This is a large supermarket where you can buy everything you need: groceries, household and cleaning products, baby care items, clothing, sports equipment, and cosmetics. In the same building, you can also find a bakery with freshly baked goods, ready-made meals, and sushi. It is located 8 km away and about a 15-minute drive.",
             fr: "Il s’agit d’un grand supermarché où vous pouvez acheter tout ce dont vous avez besoin : produits alimentaires, droguerie, articles pour le soin du bébé, textile, équipements sportifs et produits cosmétiques. Dans le même bâtiment, vous trouverez également une boulangerie avec des produits fraîchement cuits, des plats préparés et des sushis. Il se trouve à 8 km, soit environ 15 minutes en voiture.",
         },        
-        source: "https://share.google/yQ5DG3qLVGdiMQsa1"
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Carrefour%2C+Santa+Susanna%2C+Spain"
     },
     {
         id: "lidl",
@@ -24,7 +24,7 @@ export const supermarkets = [
             en: "Lidl is a practical and affordable supermarket where you can do your daily shopping conveniently. It offers fresh food, fruits and vegetables, freshly baked bread, and cleaning products, as well as weekly promotions and home goods. It is located 8.3 km away, about a 13-minute drive.",
             fr: "Lidl est un supermarché pratique et économique où vous pouvez faire vos courses quotidiennes en toute simplicité. Il propose des produits frais, fruits et légumes, du pain fraîchement cuit et des produits de nettoyage, ainsi que des promotions hebdomadaires et des articles pour la maison. Il se trouve à 8,3 km, soit environ 13 minutes en voiture.",
         },
-        source: "https://share.google/byH0NZcQOFEtddJj0"
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Lidl%2C+Santa+Susanna%2C+Spain"
     },
     {
         id: "mercadona",
@@ -35,17 +35,17 @@ export const supermarkets = [
             en: "Mercadona is a modern and well-organized supermarket where you can do your daily shopping comfortably. It offers fresh products, fruits and vegetables, a bakery, ready-made meals, and household items, as well as quality private-label brands. It is located 7 km away, about a 14-minute drive.",
             fr: "Mercadona est un supermarché moderne et bien organisé où vous pouvez faire vos courses quotidiennes en toute simplicité. Il propose des produits frais, fruits et légumes, une boulangerie, des plats préparés et des articles pour la maison, ainsi que des marques propres de qualité. Il se trouve à 7 km, soit environ 14 minutes en voiture.",
         },
-        source: "https://share.google/keWClDF5NcZQOeIXl"
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Mercadona%2C+Malgrat+de+Mar%2C+Spain"
     },
     {
         id: "esclat",
         name: "Esclat",
         image: esclatImg,
         description: {
-            es: "Esclat es un amplio y moderno supermercado situado en Palafolls, a 14 minutos en coche de nuestro alojamiento. Destaca por su variedad de productos frescos y de proximidad. Encontraréis carnicería, pescadería, frutería, panadería, pollos asados, una amplia selección de vinos y productos para el hogar y las mascotas. Dispone de aparcamiento, puntos de recarga para vehículos eléctricos y una gasolinera EsclatOil.",
-            en: "Esclat is a spacious and modern supermarket located in Palafolls, a 14-minute drive from our accommodation. It stands out for its variety of fresh and locally sourced products. You will find a butcher's counter, fish counter, fruit and vegetables, bakery, roast chickens, a wide selection of wines, household and pet products. It also offers parking, electric vehicle charging stations and an EsclatOil petrol station.",
-            fr: "Esclat est un supermarché spacieux et moderne situé à Palafolls, à 14 minutes en voiture de notre hébergement. Il se distingue par sa variété de produits frais et locaux. Vous y trouverez une boucherie, une poissonnerie, des fruits et légumes, une boulangerie, des poulets rôtis, un large choix de vins et des articles pour la maison et les animaux. Il dispose également d'un parking, de bornes de recharge électrique et d'une station-service EsclatOil."
+            es: "Esclat es un amplio y moderno supermercado situado en Palafolls, a 14 minutos en coche de nuestro alojamiento. Destaca por su variedad de productos frescos y de proximidad. Encontraréis carnicería, pescadería, frutería, panadería, una amplia selección de vinos y productos para el hogar y las mascotas. Dispone de aparcamiento, puntos de recarga para vehículos eléctricos y una gasolinera EsclatOil.",
+            en: "Esclat is a spacious and modern supermarket located in Palafolls, a 14-minute drive from our accommodation. It stands out for its variety of fresh and locally sourced products. You will find a butcher's counter, fish counter, fruit and vegetables, bakery, a wide selection of wines, household and pet products. It also offers parking, electric vehicle charging stations and an EsclatOil petrol station.",
+            fr: "Esclat est un supermarché spacieux et moderne situé à Palafolls, à 14 minutes en voiture de notre hébergement. Il se distingue par sa variété de produits frais et locaux. Vous y trouverez une boucherie, une poissonnerie, des fruits et légumes, une boulangerie, un large choix de vins et des articles pour la maison et les animaux. Il dispose également d'un parking, de bornes de recharge électrique et d'une station-service EsclatOil."
         },
-        source: "https://www.google.com/maps/search/?api=1&query=Esclat+Palafolls"
+        gps: "https://www.google.com/maps/dir/?api=1&destination=Esclat%2C+Palafolls%2C+Spain"
     },    
 ]

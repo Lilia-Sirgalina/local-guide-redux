@@ -9,7 +9,7 @@ const Home = () => {
     const {i18n, t} = useTranslation();
     const lang = i18n.language.split("-")[0];
     const { currentItem, previous, next } = useCarousel(supermarkets);
-    const { name, image, description, source } = currentItem;
+    const { name, image, description, gps } = currentItem;
    
     
     return (
@@ -29,8 +29,8 @@ const Home = () => {
                     </div>
                     <img className='storeCardImage' src={image} alt={name} width='280' height='150' />
                     <p>{description?.[lang] || description?.en}</p>
-                    <a className='linkToGoogle colorMarketLink googleLink' href={source} target='_blank' rel='noopener noreferrer'>
-                        {t("google")}
+                    <a className='linkToGoogle colorMarketLink googleLink' href={gps} target='_blank' rel='noopener noreferrer'>
+                        {t("directions")}
                     </a>
                 </div>                
                     
