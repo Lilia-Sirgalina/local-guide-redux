@@ -7,7 +7,7 @@ import camiDeRondaImg from '../assets/activNaturePictures/cami.webp'
 export const walks = [
     {
         id: "marimurtra",
-        name: "Jardí Botànic Marimurtra",
+        name: "Jardín Botánico Marimurtra",
         image: marimurtraImg,
         description: {
             es: "Situado en Blanes, a 25 minutos en coche de nuestro alojamiento, Marimurtra es uno de los jardines botánicos más bonitos de la Costa Brava. Podéis pasear entre plantas exóticas y mediterráneas, descubrir rincones llenos de encanto y disfrutar de espectaculares vistas al mar desde sus miradores. El emblemático templete de Linneo es un lugar ideal para hacer unas fotografías impresionantes.",

@@ -10,7 +10,7 @@ import nextBtn from '../../assets/icons8-forward-64.png';
 const BarcelonaExcursionCard = () => {
     const { i18n, t } = useTranslation();
     const { currentItem: excursion, currentIndex, previous, next } = useCarousel(barcelonaExcursions);
-    const { name, image, description, routes, itinerary, practicalInfo, warning, website } = excursion;
+    const { name, image, description, routes, itinerary, practicalInfo, warning, website, parking } = excursion;
     const language = i18n.language.split('-')[0];
     const lang = name[language] ? language : 'en';
     const [selected, setSelected] = useState(null);
@@ -63,12 +63,20 @@ const BarcelonaExcursionCard = () => {
                 {practicalInfo[lang].map(note => <li key={note}>{note}</li>)}
             </ul>
             {warning && <p><strong>{t('important')}</strong> {warning[lang]}</p>}
-            {website && (
+            {(website || parking) && (
                 <div className='barcelonaWebsiteLinks'>
-                    <a className='linkToGoogle colorRestaurantsLink googleLink'
-                        href={website.url} target='_blank' rel='noopener noreferrer'>
-                        {website.name[lang]}
-                    </a>
+                    {website && (
+                        <a className='linkToGoogle colorRestaurantsLink googleLink'
+                            href={website.url} target='_blank' rel='noopener noreferrer'>
+                            {website.name[lang]}
+                        </a>
+                    )}
+                    {parking && (
+                        <a className='linkToGoogle colorRestaurantsLink googleLink'
+                            href={parking} target='_blank' rel='noopener noreferrer'>
+                            {t('parking')}
+                        </a>
+                    )}
                 </div>
             )}
             {selected && <BarcelonaModal attraction={selected} onClose={() => setSelected(null)} />}

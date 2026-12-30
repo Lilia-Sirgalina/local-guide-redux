@@ -6,7 +6,7 @@ const catalunya = {
 };
 const rambla = { name: "La Rambla", attractionId: "rambla-boqueria" };
 const reial = { name: "Plaça Reial", url: "https://www.google.com/maps/search/?api=1&query=Plaça+Reial+Barcelona" };
-const portVell = { name: "Port Vell", url: "https://www.portvellbcn.cat/" };
+const portVell = { name: "Port Vell", url: "https://maps.app.goo.gl/YxUGwbWF61PAxPfP6" };
 const boqueria = {
     name: { es: "Mercado de la Boquería", en: "La Boqueria Market", fr: "Marché de la Boqueria" },
     attractionId: "rambla-boqueria"
@@ -102,7 +102,8 @@ export const barcelonaExcursions = [
                 fr: "Site officiel et achat de billets"
             },
             url: "https://www.barcelonabusturistic.cat/es"
-        }
+        },
+        parking: "https://maps.app.goo.gl/wFcn5e7fSo3r4RJC7"
     },
     {
         id: "historic-barcelona",
